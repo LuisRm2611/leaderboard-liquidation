@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Evidence-led liquidation source directory for Dallas–Fort Worth.">
+  <title>Leaderboard Liquidation | DFW Sources</title>
+  <style>
+    :root { --ink:#12201b; --muted:#587066; --paper:#f6f7f2; --card:#fff; --line:#dce4dc; --accent:#176b4d; --accent-soft:#dcefe4; }
+    * { box-sizing:border-box } body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif }
+    header, main { max-width:1120px; margin:auto; padding:28px 24px } header { padding-top:56px } .eyebrow { color:var(--accent); font-weight:750; letter-spacing:.08em; text-transform:uppercase; font-size:.78rem } h1 { margin:.2rem 0 .5rem; font-size:clamp(2rem,5vw,3.7rem); letter-spacing:-.045em; line-height:1.04 } .intro { max-width:720px; color:var(--muted); font-size:1.08rem }
+    .controls { display:flex; gap:12px; flex-wrap:wrap; margin:28px 0 20px } input,select { font:inherit; border:1px solid var(--line); border-radius:8px; padding:11px 12px; background:#fff } input { min-width:260px; flex:1 } select { min-width:190px } .count { color:var(--muted); margin:0 0 14px }
+    #list { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:16px } article { display:flex; flex-direction:column; min-height:290px; padding:20px; border:1px solid var(--line); border-radius:12px; background:var(--card); box-shadow:0 1px 1px rgba(10,40,25,.03) } h2 { font-size:1.22rem; margin:12px 0 4px } .type,.location { margin:0; color:var(--muted) }.badge { align-self:flex-start; padding:4px 8px; border-radius:99px; background:var(--accent-soft); color:#135438; font-size:.78rem; font-weight:700; text-transform:uppercase; letter-spacing:.04em }.tags { display:flex; gap:6px; flex-wrap:wrap; margin:18px 0 }.tag { background:#eef2ee; border-radius:5px; padding:3px 7px; font-size:.85rem }.links { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-top:auto; padding-top:10px } a { color:#075f41; font-weight:650; text-underline-offset:3px }.date { color:var(--muted); font-size:.82rem; margin:12px 0 0 } footer { max-width:1120px; margin:28px auto 0; padding:20px 24px 45px; color:var(--muted); border-top:1px solid var(--line); font-size:.9rem }.empty { grid-column:1/-1; padding:28px; border:1px dashed var(--line); border-radius:12px; color:var(--muted) }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">Dallas–Fort Worth</div>
+    <h1>Liquidation sources, with evidence.</h1>
+    <p class="intro">A practical directory of DFW liquidation suppliers and auction services. Listings are not endorsements. Every displayed fact links to its official source and shows when it was checked.</p>
+  </header>
+  <main>
+    <section class="controls" aria-label="Directory filters">
+      <input id="query" type="search" placeholder="Search name, location, or inventory" aria-label="Search listings">
+      <select id="type" aria-label="Filter by source type"><option value="">All source types</option></select>
+    </section>
+    <p class="count" id="count" aria-live="polite"></p>
+    <section id="list" aria-label="Liquidation source listings"></section>
+  </main>
+  <footer>Evidence policy: official business websites or official business social profiles only. Status <strong>source-checked</strong> means an official source was reviewed; it does not mean the business has confirmed its listing. Availability, terms, and prices must be confirmed directly with each source. <a href="claim.html">Claim or update this listing</a></footer>
+  <script>
+    const $ = s => document.querySelector(s);
+    const safe = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    let sources=[];
+    const field = (obj, label) => `<a href="${obj.evidenceUrl}" target="_blank" rel="noopener noreferrer" aria-label="Evidence for ${label}">${safe(obj.value)}</a>`;
+    function render() {
+      const term=$('#query').value.toLowerCase(), type=$('#type').value;
+      const filtered=sources.filter(s => !type || s.sourceType.value===type).filter(s => JSON.stringify(s).toLowerCase().includes(term));
+      $('#count').textContent=`${filtered.length} source-checked listing${filtered.length===1?'':'s'}`;
+      $('#list').innerHTML=filtered.length ? filtered.map(s => `<article><span class="badge">${s.status}</span><h2>${field(s.businessName, `${s.businessName.value} name`)}</h2><p class="type">${field(s.sourceType, 'source type')}</p><p class="location">${field(s.location, 'location')}</p><div class="tags">${s.inventoryFocus.map(x=>`<span class="tag">${field(x, 'inventory focus')}</span>`).join('')}</div><div class="links"><a href="${s.website.value}" target="_blank" rel="noopener noreferrer">Visit website</a><a href="${s.evidence[0].url}" target="_blank" rel="noopener noreferrer">View evidence</a><a href="claim.html?business=${encodeURIComponent(s.businessName.value)}&website=${encodeURIComponent(s.website.value)}">Claim or update this listing</a></div><p class="date">Facts checked: ${s.checkedAt}</p></article>`).join('') : '<p class="empty">No matching sources. Try a different search.</p>';
+    }
+    fetch('data/sources.json').then(r => { if (!r.ok) throw Error('Data could not be loaded'); return r.json() }).then(data => { sources=data; [...new Set(data.map(s=>s.sourceType.value))].sort().forEach(t => $('#type').insertAdjacentHTML('beforeend', `<option>${safe(t)}</option>`)); render(); }).catch(() => $('#list').innerHTML='<p class="empty">Directory data is unavailable. Please try again later.</p>');
+    $('#query').addEventListener('input',render); $('#type').addEventListener('change',render);
+  </script>
+</body>
+</html>

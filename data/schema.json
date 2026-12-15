@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Leaderboard Liquidation source record",
+  "type": "object",
+  "required": ["id", "status", "businessName", "website", "evidence", "checkedAt", "auditNote"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "status": { "enum": ["candidate", "source-checked", "owner-verified", "rejected"] },
+    "businessName": { "$ref": "#/$defs/evidencedString" },
+    "website": { "$ref": "#/$defs/evidencedUrl" },
+    "location": { "$ref": "#/$defs/evidencedString" },
+    "sourceType": { "$ref": "#/$defs/evidencedString" },
+    "inventoryFocus": { "type": "array", "items": { "$ref": "#/$defs/evidencedString" } },
+    "evidence": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/evidence" } },
+    "auditNote": { "$ref": "#/$defs/evidencedString" },
+    "checkedAt": { "type": "string", "format": "date" }
+  },
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "required": ["url", "checkedAt"],
+      "properties": {
+        "url": { "type": "string", "format": "uri" },
+        "checkedAt": { "type": "string", "format": "date" }
+      }
+    },
+    "evidencedString": {
+      "type": "object",
+      "required": ["value", "evidenceUrl", "checkedAt"],
+      "properties": {
+        "value": { "type": "string" },
+        "evidenceUrl": { "type": "string", "format": "uri" },
+        "checkedAt": { "type": "string", "format": "date" }
+      }
+    },
+    "evidencedUrl": {
+      "type": "object",
+      "required": ["value", "evidenceUrl", "checkedAt"],
+      "properties": {
+        "value": { "type": "string", "format": "uri" },
+        "evidenceUrl": { "type": "string", "format": "uri" },
+        "checkedAt": { "type": "string", "format": "date" }
+      }
+    }
+  }
+}

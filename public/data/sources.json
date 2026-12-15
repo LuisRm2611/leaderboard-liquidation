@@ -1,0 +1,102 @@
+[
+  {
+    "id": "quicklotz", "status": "source-checked", "checkedAt": "2026-09-04",
+    "auditNote": { "value": "Confirmed name, Fort Worth location, merchandise liquidation, pallets, truckloads, and online auctions. No fields removed.", "evidenceUrl": "https://www.quicklotz.com/", "checkedAt": "2026-09-04" },
+    "businessName": { "value": "Quicklotz", "evidenceUrl": "https://www.quicklotz.com/", "checkedAt": "2026-09-04" },
+    "website": { "value": "https://www.quicklotz.com/", "evidenceUrl": "https://www.quicklotz.com/", "checkedAt": "2026-09-04" },
+    "location": { "value": "4500 Cambridge Rd, Suite 100, Fort Worth, TX 76155", "evidenceUrl": "https://www.quicklotz.com/", "checkedAt": "2026-09-04" },
+    "sourceType": { "value": "Wholesale liquidator and auction source", "evidenceUrl": "https://www.quicklotz.com/", "checkedAt": "2026-09-04" },
+    "inventoryFocus": [{ "value": "Pallets and truckloads", "evidenceUrl": "https://www.quicklotz.com/", "checkedAt": "2026-09-04" }, { "value": "Online auctions", "evidenceUrl": "https://www.quicklotz.com/", "checkedAt": "2026-09-04" }],
+    "evidence": [{ "url": "https://www.quicklotz.com/", "checkedAt": "2026-09-04" }]
+  },
+  {
+    "id": "dealfw", "status": "source-checked", "checkedAt": "2026-09-04",
+    "auditNote": { "value": "Confirmed name, Arlington address, local liquidation auction, overstock, returns, and pallet auctions. No fields removed.", "evidenceUrl": "https://www.dealfw.com/", "checkedAt": "2026-09-04" },
+    "businessName": { "value": "DealFW Stockyard Co.", "evidenceUrl": "https://www.dealfw.com/", "checkedAt": "2026-09-04" },
+    "website": { "value": "https://www.dealfw.com/", "evidenceUrl": "https://www.dealfw.com/", "checkedAt": "2026-09-04" },
+    "location": { "value": "1208 Commercial Blvd N, Arlington, TX 76001", "evidenceUrl": "https://www.dealfw.com/", "checkedAt": "2026-09-04" },
+    "sourceType": { "value": "Local liquidation auction", "evidenceUrl": "https://www.dealfw.com/", "checkedAt": "2026-09-04" },
+    "inventoryFocus": [{ "value": "Overstock and returned merchandise", "evidenceUrl": "https://www.dealfw.com/", "checkedAt": "2026-09-04" }, { "value": "Pallet auctions", "evidenceUrl": "https://www.dealfw.com/", "checkedAt": "2026-09-04" }],
+    "evidence": [{ "url": "https://www.dealfw.com/", "checkedAt": "2026-09-04" }]
+  },
+  {
+    "id": "deal-factory", "status": "source-checked", "checkedAt": "2026-09-04",
+    "auditNote": { "value": "Confirmed name, Dallas warehouse address, liquidation warehouse, customer returns, pallets, and truckloads. No fields removed.", "evidenceUrl": "https://www.dealfactoryus.com/", "checkedAt": "2026-09-04" },
+    "businessName": { "value": "DEAL FACTORY", "evidenceUrl": "https://www.dealfactoryus.com/", "checkedAt": "2026-09-04" },
+    "website": { "value": "https://www.dealfactoryus.com/", "evidenceUrl": "https://www.dealfactoryus.com/", "checkedAt": "2026-09-04" },
+    "location": { "value": "10836 Grissom Ln Suite 109, Dallas, TX 75229", "evidenceUrl": "https://www.dealfactoryus.com/", "checkedAt": "2026-09-04" },
+    "sourceType": { "value": "Liquidation warehouse", "evidenceUrl": "https://www.dealfactoryus.com/", "checkedAt": "2026-09-04" },
+    "inventoryFocus": [{ "value": "Customer returns", "evidenceUrl": "https://www.dealfactoryus.com/", "checkedAt": "2026-09-04" }, { "value": "Pallets and truckloads", "evidenceUrl": "https://www.dealfactoryus.com/", "checkedAt": "2026-09-04" }],
+    "evidence": [{ "url": "https://www.dealfactoryus.com/", "checkedAt": "2026-09-04" }]
+  },
+  {
+    "id": "discount-truckloads", "status": "source-checked", "checkedAt": "2026-09-04",
+    "auditNote": { "value": "Confirmed name, Dallas address, pallet and truckload supply, and closeout, surplus, overstock, and customer-return inventory. No fields removed.", "evidenceUrl": "https://www.dtlots.com/about-us/", "checkedAt": "2026-09-04" },
+    "businessName": { "value": "Discount Truckloads", "evidenceUrl": "https://www.dtlots.com/about-us/", "checkedAt": "2026-09-04" },
+    "website": { "value": "https://www.dtlots.com/", "evidenceUrl": "https://www.dtlots.com/about-us/", "checkedAt": "2026-09-04" },
+    "location": { "value": "2828 Anode Ln., Dallas, TX 75220", "evidenceUrl": "https://www.dtlots.com/about-us/", "checkedAt": "2026-09-04" },
+    "sourceType": { "value": "Pallet and truckload supplier", "evidenceUrl": "https://www.dtlots.com/about-us/", "checkedAt": "2026-09-04" },
+    "inventoryFocus": [{ "value": "Closeout, surplus, overstock, and customer returns", "evidenceUrl": "https://www.dtlots.com/about-us/", "checkedAt": "2026-09-04" }],
+    "evidence": [{ "url": "https://www.dtlots.com/about-us/", "checkedAt": "2026-09-04" }]
+  },
+  {
+    "id": "legacy-pallet-liquidators", "status": "source-checked", "checkedAt": "2026-09-04",
+    "auditNote": { "value": "Confirmed name, Dallas–Fort Worth coverage, wholesale liquidation pallets, and truckload opportunities. No fields removed.", "evidenceUrl": "https://legacypalletliquidators.com/index.html", "checkedAt": "2026-09-04" },
+    "businessName": { "value": "Legacy Pallet Liquidators", "evidenceUrl": "https://legacypalletliquidators.com/index.html", "checkedAt": "2026-09-04" },
+    "website": { "value": "https://legacypalletliquidators.com/", "evidenceUrl": "https://legacypalletliquidators.com/index.html", "checkedAt": "2026-09-04" },
+    "location": { "value": "Dallas–Fort Worth, Texas", "evidenceUrl": "https://legacypalletliquidators.com/index.html", "checkedAt": "2026-09-04" },
+    "sourceType": { "value": "Wholesale pallet liquidator", "evidenceUrl": "https://legacypalletliquidators.com/index.html", "checkedAt": "2026-09-04" },
+    "inventoryFocus": [{ "value": "Liquidation pallets", "evidenceUrl": "https://legacypalletliquidators.com/index.html", "checkedAt": "2026-09-04" }, { "value": "Truckload inventory", "evidenceUrl": "https://legacypalletliquidators.com/index.html", "checkedAt": "2026-09-04" }],
+    "evidence": [{ "url": "https://legacypalletliquidators.com/index.html", "checkedAt": "2026-09-04" }]
+  },
+  {
+    "id": "palletcove", "status": "source-checked", "checkedAt": "2026-09-04",
+    "auditNote": { "value": "Confirmed name, Dallas location, wholesale liquidation activity, and manifested pallets and truckloads. No fields removed.", "evidenceUrl": "https://palletcoveliquidation.com/", "checkedAt": "2026-09-04" },
+    "businessName": { "value": "PalletCove Liquidation", "evidenceUrl": "https://palletcoveliquidation.com/", "checkedAt": "2026-09-04" },
+    "website": { "value": "https://palletcoveliquidation.com/", "evidenceUrl": "https://palletcoveliquidation.com/", "checkedAt": "2026-09-04" },
+    "location": { "value": "Dallas, Texas", "evidenceUrl": "https://palletcoveliquidation.com/", "checkedAt": "2026-09-04" },
+    "sourceType": { "value": "Liquidation warehouse", "evidenceUrl": "https://palletcoveliquidation.com/", "checkedAt": "2026-09-04" },
+    "inventoryFocus": [{ "value": "Liquidation pallets and truckloads", "evidenceUrl": "https://palletcoveliquidation.com/", "checkedAt": "2026-09-04" }],
+    "evidence": [{ "url": "https://palletcoveliquidation.com/", "checkedAt": "2026-09-04" }]
+  },
+  {
+    "id": "lucky-duck-auctions", "status": "source-checked", "checkedAt": "2026-09-04",
+    "auditNote": { "value": "Confirmed Lucky Duck Auctions branding, Dallas–Fort Worth service language, online estate auctions, and commercial business liquidations. No fields removed.", "evidenceUrl": "https://www.luckyducksales.com/", "checkedAt": "2026-09-04" },
+    "businessName": { "value": "Lucky Duck Auctions", "evidenceUrl": "https://www.luckyducksales.com/", "checkedAt": "2026-09-04" },
+    "website": { "value": "https://www.luckyducksales.com/", "evidenceUrl": "https://www.luckyducksales.com/", "checkedAt": "2026-09-04" },
+    "location": { "value": "Dallas–Fort Worth area", "evidenceUrl": "https://www.luckyducksales.com/", "checkedAt": "2026-09-04" },
+    "sourceType": { "value": "Online auction and business liquidation service", "evidenceUrl": "https://www.luckyducksales.com/", "checkedAt": "2026-09-04" },
+    "inventoryFocus": [{ "value": "Commercial business liquidations", "evidenceUrl": "https://www.luckyducksales.com/", "checkedAt": "2026-09-04" }, { "value": "Estate auctions", "evidenceUrl": "https://www.luckyducksales.com/", "checkedAt": "2026-09-04" }],
+    "evidence": [{ "url": "https://www.luckyducksales.com/", "checkedAt": "2026-09-04" }]
+  },
+  {
+    "id": "bidstar-auctions", "status": "source-checked", "checkedAt": "2026-09-04",
+    "auditNote": { "value": "Confirmed name, Benbrook address and Dallas–Fort Worth service area, online auction and liquidation services, commercial assets, and estate-sale auctions. Refined estate focus wording.", "evidenceUrl": "https://bidstarauctions.com/", "checkedAt": "2026-09-04" },
+    "businessName": { "value": "BidStar Auctions", "evidenceUrl": "https://bidstarauctions.com/", "checkedAt": "2026-09-04" },
+    "website": { "value": "https://bidstarauctions.com/", "evidenceUrl": "https://bidstarauctions.com/", "checkedAt": "2026-09-04" },
+    "location": { "value": "Benbrook, TX; serves Dallas–Fort Worth", "evidenceUrl": "https://bidstarauctions.com/", "checkedAt": "2026-09-04" },
+    "sourceType": { "value": "Online auction and liquidation service", "evidenceUrl": "https://bidstarauctions.com/", "checkedAt": "2026-09-04" },
+    "inventoryFocus": [{ "value": "Business and commercial assets", "evidenceUrl": "https://bidstarauctions.com/", "checkedAt": "2026-09-04" }, { "value": "Estate sale auctions", "evidenceUrl": "https://bidstarauctions.com/", "checkedAt": "2026-09-04" }],
+    "evidence": [{ "url": "https://bidstarauctions.com/", "checkedAt": "2026-09-04" }]
+  },
+  {
+    "id": "united-auction-group", "status": "source-checked", "checkedAt": "2026-09-04",
+    "auditNote": { "value": "Confirmed name, Dallas auction and liquidation wording, and furniture and restaurant-equipment auction focus from the official page title. Changed location from Dallas–Fort Worth to Dallas.", "evidenceUrl": "https://unitedauctiongroup.com/", "checkedAt": "2026-09-04" },
+    "businessName": { "value": "United Auction Group", "evidenceUrl": "https://unitedauctiongroup.com/", "checkedAt": "2026-09-04" },
+    "website": { "value": "https://unitedauctiongroup.com/", "evidenceUrl": "https://unitedauctiongroup.com/", "checkedAt": "2026-09-04" },
+    "location": { "value": "Dallas", "evidenceUrl": "https://unitedauctiongroup.com/", "checkedAt": "2026-09-04" },
+    "sourceType": { "value": "Auction and liquidation service", "evidenceUrl": "https://unitedauctiongroup.com/", "checkedAt": "2026-09-04" },
+    "inventoryFocus": [{ "value": "Furniture liquidation auctions", "evidenceUrl": "https://unitedauctiongroup.com/", "checkedAt": "2026-09-04" }, { "value": "Restaurant equipment auctions", "evidenceUrl": "https://unitedauctiongroup.com/", "checkedAt": "2026-09-04" }],
+    "evidence": [{ "url": "https://unitedauctiongroup.com/", "checkedAt": "2026-09-04" }]
+  },
+  {
+    "id": "richard-hirsch-company", "status": "source-checked", "checkedAt": "2026-09-04",
+    "auditNote": { "value": "Confirmed company name, Dallas location, inventory-liquidation service, and retail, commercial, industrial, overstock, and problem-inventory focus. No fields removed.", "evidenceUrl": "https://www.liquidationdallastx.com/", "checkedAt": "2026-09-04" },
+    "businessName": { "value": "Richard Hirsch Company LLC", "evidenceUrl": "https://www.liquidationdallastx.com/", "checkedAt": "2026-09-04" },
+    "website": { "value": "https://www.liquidationdallastx.com/", "evidenceUrl": "https://www.liquidationdallastx.com/", "checkedAt": "2026-09-04" },
+    "location": { "value": "Dallas, Texas", "evidenceUrl": "https://www.liquidationdallastx.com/", "checkedAt": "2026-09-04" },
+    "sourceType": { "value": "Inventory liquidation company", "evidenceUrl": "https://www.liquidationdallastx.com/", "checkedAt": "2026-09-04" },
+    "inventoryFocus": [{ "value": "Retail, commercial, and industrial inventories", "evidenceUrl": "https://www.liquidationdallastx.com/", "checkedAt": "2026-09-04" }, { "value": "Overstock and problem inventories", "evidenceUrl": "https://www.liquidationdallastx.com/", "checkedAt": "2026-09-04" }],
+    "evidence": [{ "url": "https://www.liquidationdallastx.com/", "checkedAt": "2026-09-04" }]
+  }
+]
