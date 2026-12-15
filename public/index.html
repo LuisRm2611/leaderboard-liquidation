@@ -36,10 +36,10 @@
     function render() {
       const term=$('#query').value.toLowerCase(), type=$('#type').value;
       const filtered=sources.filter(s => !type || s.sourceType.value===type).filter(s => JSON.stringify(s).toLowerCase().includes(term));
-      $('#count').textContent=`${filtered.length} source-checked listing${filtered.length===1?'':'s'}`;
+      $('#count').textContent=`${filtered.length} public listing${filtered.length===1?'':'s'}`;
       $('#list').innerHTML=filtered.length ? filtered.map(s => `<article><span class="badge">${s.status}</span><h2>${field(s.businessName, `${s.businessName.value} name`)}</h2><p class="type">${field(s.sourceType, 'source type')}</p><p class="location">${field(s.location, 'location')}</p><div class="tags">${s.inventoryFocus.map(x=>`<span class="tag">${field(x, 'inventory focus')}</span>`).join('')}</div><div class="links"><a href="${s.website.value}" target="_blank" rel="noopener noreferrer">Visit website</a><a href="${s.evidence[0].url}" target="_blank" rel="noopener noreferrer">View evidence</a><a href="claim.html?business=${encodeURIComponent(s.businessName.value)}&website=${encodeURIComponent(s.website.value)}">Claim or update this listing</a></div><p class="date">Facts checked: ${s.checkedAt}</p></article>`).join('') : '<p class="empty">No matching sources. Try a different search.</p>';
     }
-    fetch('data/sources.json').then(r => { if (!r.ok) throw Error('Data could not be loaded'); return r.json() }).then(data => { sources=data; [...new Set(data.map(s=>s.sourceType.value))].sort().forEach(t => $('#type').insertAdjacentHTML('beforeend', `<option>${safe(t)}</option>`)); render(); }).catch(() => $('#list').innerHTML='<p class="empty">Directory data is unavailable. Please try again later.</p>');
+    fetch('data/sources.json').then(r => { if (!r.ok) throw Error('Data could not be loaded'); return r.json() }).then(data => { sources=data.filter(s => s.status==='source-checked' || s.status==='owner-verified'); [...new Set(sources.map(s=>s.sourceType.value))].sort().forEach(t => $('#type').insertAdjacentHTML('beforeend', `<option>${safe(t)}</option>`)); render(); }).catch(() => $('#list').innerHTML='<p class="empty">Directory data is unavailable. Please try again later.</p>');
     $('#query').addEventListener('input',render); $('#type').addEventListener('change',render);
   </script>
 </body>
