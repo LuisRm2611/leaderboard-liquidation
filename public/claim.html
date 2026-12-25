@@ -3,48 +3,218 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Request a correction or claim a Leaderboard Liquidation directory listing.">
-  <title>Claim or update a listing | Leaderboard Liquidation</title>
+  <meta name="description" content="Claim, update, or sponsor a verified Dallas–Fort Worth liquidation directory listing.">
+  <title>Claim or Update a Listing | Leaderboard Liquidation</title>
   <style>
-    :root { --ink:#12201b; --muted:#587066; --paper:#f6f7f2; --card:#fff; --line:#dce4dc; --accent:#176b4d; --accent-soft:#dcefe4; }
-    * { box-sizing:border-box } body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif } header,main,footer { max-width:780px; margin:auto; padding:28px 24px } header { padding-top:56px }.eyebrow { color:var(--accent); font-weight:750; letter-spacing:.08em; text-transform:uppercase; font-size:.78rem } h1 { margin:.2rem 0 .5rem; font-size:clamp(2rem,5vw,3.5rem); letter-spacing:-.045em; line-height:1.04 } .intro,.hint { color:var(--muted) } .notice { margin:26px 0; padding:16px; border:1px solid #bbd8c9; border-radius:10px; background:var(--accent-soft) } form { padding:22px; border:1px solid var(--line); border-radius:12px; background:var(--card) } label { display:block; margin:16px 0 6px; font-weight:700 } input,textarea { width:100%; font:inherit; border:1px solid var(--line); border-radius:8px; padding:11px 12px; background:#fff } textarea { min-height:150px; resize:vertical } button { margin-top:20px; border:0; border-radius:8px; padding:12px 16px; background:var(--accent); color:#fff; font:inherit; font-weight:700; cursor:pointer } button:hover { background:#0f563d } a { color:#075f41; font-weight:650; text-underline-offset:3px } footer { margin-top:28px; padding-bottom:45px; border-top:1px solid var(--line); font-size:.9rem; color:var(--muted) }
+    :root {
+      color-scheme: light;
+      --ink: #18251f;
+      --muted: #68766f;
+      --paper: #f5f7f5;
+      --surface: #fff;
+      --line: #e2e8e3;
+      --green: #23734e;
+      --green-dark: #15583a;
+      --green-soft: #e8f4ec;
+      --shadow: 0 12px 34px rgb(25 49 35 / 5%);
+    }
+
+    * { box-sizing: border-box }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif }
+    a { color: var(--green-dark); text-underline-offset: 3px }
+    button, input, textarea { font: inherit }
+    .shell { width: min(780px, 100% - 48px); margin-inline: auto }
+    .topbar { border-bottom: 1px solid var(--line); background: var(--surface) }
+    .topbar-inner { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 16px }
+    .brand { color: var(--ink); font-size: 1rem; font-weight: 760; letter-spacing: -.02em; text-decoration: none }
+    .brand-mark { display: inline-grid; width: 30px; height: 30px; margin-right: 9px; place-items: center; border-radius: 8px; background: var(--green); color: #fff; font-size: .8rem; vertical-align: middle }
+    main { padding-block: 54px 64px }
+    .eyebrow { margin: 0 0 8px; color: var(--green); font-size: .76rem; font-weight: 750; letter-spacing: .11em; text-transform: uppercase }
+    h1 { margin: 0; font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.055em; line-height: 1.08 }
+    .intro { max-width: 660px; margin: 14px 0 26px; color: var(--muted); font-size: 1.02rem }
+    .notice { margin: 0 0 18px; padding: 15px 17px; border: 1px solid #cfe2d5; border-radius: 10px; background: var(--green-soft); color: #354b3d }
+    .notice strong { color: var(--green-dark) }
+    .listing-id { display: block; margin-top: 5px; font-size: .88rem }
+    .listing-id code { margin-left: 5px; color: var(--ink); font-size: .9rem; font-weight: 700 }
+    .listing-note { margin: 7px 0 0; color: var(--muted); font-size: .84rem }
+    .form-card { padding: 23px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); box-shadow: var(--shadow) }
+    .form-card h2 { margin: 0 0 4px; font-size: 1.15rem; letter-spacing: -.02em }
+    .form-intro { margin: 0 0 18px; color: var(--muted); font-size: .9rem }
+    .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 15px }
+    .field { min-width: 0; margin-top: 14px }
+    .field.full { grid-column: 1 / -1 }
+    label { display: block; margin-bottom: 6px; color: #35433a; font-size: .88rem; font-weight: 680 }
+    input, textarea { width: 100%; min-height: 43px; padding: 10px 12px; border: 1px solid #dce4de; border-radius: 8px; background: #fff; color: var(--ink); outline: none }
+    textarea { min-height: 128px; resize: vertical }
+    input:focus, textarea:focus, button:focus-visible, a:focus-visible { outline: 3px solid rgb(35 115 78 / 22%); outline-offset: 2px; border-color: var(--green) }
+    .form-actions { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 21px }
+    .hint { max-width: 430px; margin: 0; color: var(--muted); font-size: .82rem }
+    button { flex: 0 0 auto; min-height: 43px; padding: 10px 16px; border: 0; border-radius: 8px; background: var(--green); color: #fff; cursor: pointer; font-weight: 700 }
+    button:hover { background: var(--green-dark) }
+    footer { padding: 20px 0 28px; border-top: 1px solid var(--line); color: var(--muted); font-size: .86rem }
+    @media (max-width: 600px) {
+      .shell { width: min(100% - 32px, 780px) }
+      .topbar-inner { min-height: 60px }
+      main { padding-block: 38px 44px }
+      .form-card { padding: 18px }
+      .fields { grid-template-columns: 1fr }
+      .field.full { grid-column: auto }
+      .form-actions { align-items: stretch; flex-direction: column }
+      button { width: 100% }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important }
+    }
   </style>
 </head>
 <body>
-  <header>
-    <div class="eyebrow">Leaderboard Liquidation</div>
-    <h1>Claim or update a listing</h1>
-    <p class="intro">Use this form to request a correction or provide information for a directory listing.</p>
-  </header>
-  <main>
-    <p class="notice"><strong>About source-checked listings:</strong> this status means public information on an official business website or official social profile was reviewed. It does not mean the business endorsed, claimed, or verified the listing.</p>
-    <form id="claim-form">
-      <label for="business">Business name</label>
-      <input id="business" name="business" autocomplete="organization" required>
-      <label for="website">Official website</label>
-      <input id="website" name="website" type="url" autocomplete="url" required>
-      <label for="requester">Requester name</label>
-      <input id="requester" name="requester" autocomplete="name" required>
-      <label for="email">Work email</label>
-      <input id="email" name="email" type="email" autocomplete="email" required>
-      <label for="corrections">Requested corrections</label>
-      <textarea id="corrections" name="corrections" required></textarea>
-      <label for="proof">Proof or source URL</label>
-      <input id="proof" name="proof" type="url" placeholder="https://" required>
-      <p class="hint">Selecting the button opens an email draft addressed to valeriaramos1990m@gmail.com. Nothing is sent automatically.</p>
-      <button type="submit">Open email draft</button>
+  <div class="topbar">
+    <nav class="topbar-inner shell" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">DFW</span>Liquidation Leaderboard</a>
+      <a href="index.html">Back to directory</a>
+    </nav>
+  </div>
+  <main class="shell">
+    <p class="eyebrow">Dallas–Fort Worth directory</p>
+    <h1 id="page-title">Claim or update a listing</h1>
+    <p class="intro" id="page-intro">Request a correction or provide information for a directory listing. We review requests before changing public listing details.</p>
+
+    <section class="notice" id="listing-context" aria-live="polite" hidden>
+      <strong>Listing update request</strong>
+      <span class="listing-id">Listing ID:<code id="listing-id"></code></span>
+      <p class="listing-note" id="listing-note" hidden></p>
+    </section>
+
+    <form class="form-card" id="request-form">
+      <h2 id="form-heading">Business details</h2>
+      <p class="form-intro" id="form-intro">Share your business contact details so we can review your request.</p>
+
+      <div class="fields">
+        <div class="field">
+          <label for="business">Business name</label>
+          <input id="business" name="business" autocomplete="organization" required>
+        </div>
+        <div class="field">
+          <label id="email-label" for="email">Work email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field full">
+          <label for="website">Official website</label>
+          <input id="website" name="website" type="url" autocomplete="url" placeholder="https://" required>
+        </div>
+      </div>
+
+      <div id="claim-fields">
+        <div class="field">
+          <label for="requester">Your name</label>
+          <input id="requester" name="requester" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="corrections">Requested corrections or listing details</label>
+          <textarea id="corrections" name="corrections" required></textarea>
+        </div>
+        <div class="field">
+          <label for="proof">Proof or official source URL</label>
+          <input id="proof" name="proof" type="url" placeholder="https://" required>
+        </div>
+      </div>
+
+      <div id="sponsor-fields" hidden>
+        <div class="field">
+          <label for="interest">Message / plan of interest</label>
+          <textarea id="interest" name="interest" required></textarea>
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <p class="hint">Submitting opens an email draft addressed to valeriaramos1990m@gmail.com. Nothing is sent automatically.</p>
+        <button id="submit-button" type="submit">Open email draft</button>
+      </div>
     </form>
   </main>
-  <footer><a href="index.html">Back to the directory</a></footer>
+  <footer>
+    <div class="shell">Source-checked listings reflect public information reviewed on official business sources; they do not imply business endorsement.</div>
+  </footer>
+
   <script>
     const params = new URLSearchParams(location.search);
-    document.querySelector('#business').value = params.get('business') || '';
-    document.querySelector('#website').value = params.get('website') || '';
-    document.querySelector('#claim-form').addEventListener('submit', event => {
+    const listingId = params.get('id') || '';
+    const sponsorMode = params.get('type') === 'sponsor';
+    const $ = selector => document.querySelector(selector);
+    const fieldValue = field => typeof field === 'string' ? field : field && typeof field.value === 'string' ? field.value : '';
+    const emailAddress = 'valeriaramos1990m@gmail.com';
+
+    if (params.get('business')) $('#business').value = params.get('business');
+    if (params.get('website')) $('#website').value = params.get('website');
+
+    if (sponsorMode) {
+      document.title = 'Feature / Sponsor Listing | Leaderboard Liquidation';
+      $('#page-title').textContent = 'Feature / Sponsor Listing';
+      $('#page-intro').textContent = 'Tell us about your business and the placement or sponsorship plan you are interested in.';
+      $('#form-heading').textContent = 'Sponsorship inquiry';
+      $('#form-intro').textContent = 'Share your business details and we will follow up about featuring your listing.';
+      $('#email-label').textContent = 'Corporate email';
+      $('#claim-fields').hidden = true;
+      $('#sponsor-fields').hidden = false;
+      $('#requester').required = false;
+      $('#corrections').required = false;
+      $('#proof').required = false;
+    } else if (listingId) {
+      $('#listing-context').hidden = false;
+      $('#listing-id').textContent = listingId;
+      fetch('data/sources.json')
+        .then(response => {
+          if (!response.ok) throw new Error(`HTTP ${response.status} while loading listing details.`);
+          return response.json();
+        })
+        .then(records => {
+          if (!Array.isArray(records)) throw new TypeError('Listing data must be an array.');
+          const record = records.find(item => item && String(item.id) === listingId);
+          if (!record) {
+            $('#listing-note').textContent = 'This ID was not found in the directory. You can still submit a request with the ID shown above.';
+            $('#listing-note').hidden = false;
+            return;
+          }
+          if (!$('#business').value) $('#business').value = fieldValue(record.businessName);
+          if (!$('#website').value) $('#website').value = fieldValue(record.website);
+        })
+        .catch(error => {
+          $('#listing-note').textContent = `Listing details could not be prefilled (${error.message}). You can still submit the ID shown above.`;
+          $('#listing-note').hidden = false;
+        });
+    }
+
+    $('#request-form').addEventListener('submit', event => {
       event.preventDefault();
       const data = new FormData(event.currentTarget);
-      const body = ['Business name: ' + data.get('business'), 'Official website: ' + data.get('website'), 'Requester name: ' + data.get('requester'), 'Work email: ' + data.get('email'), '', 'Requested corrections:', data.get('corrections'), '', 'Proof or source URL: ' + data.get('proof')].join('\n');
-      location.href = 'mailto:valeriaramos1990m@gmail.com?subject=' + encodeURIComponent('Leaderboard Liquidation listing request') + '&body=' + encodeURIComponent(body);
+      let subject;
+      let body;
+      if (sponsorMode) {
+        subject = 'Feature / Sponsor Listing';
+        body = [
+          'Business name: ' + data.get('business'),
+          'Corporate email: ' + data.get('email'),
+          'Official website: ' + data.get('website'),
+          '',
+          'Message / plan of interest:',
+          data.get('interest')
+        ].join('\n');
+      } else {
+        subject = 'Leaderboard Liquidation listing request';
+        body = [
+          'Listing ID: ' + (listingId || 'Not provided'),
+          'Business name: ' + data.get('business'),
+          'Official website: ' + data.get('website'),
+          'Requester name: ' + data.get('requester'),
+          'Work email: ' + data.get('email'),
+          '',
+          'Requested corrections or listing details:',
+          data.get('corrections'),
+          '',
+          'Proof or official source URL: ' + data.get('proof')
+        ].join('\n');
+      }
+      location.href = `mailto:${emailAddress}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
   </script>
 </body>
