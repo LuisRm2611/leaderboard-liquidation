@@ -3,44 +3,344 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Evidence-led liquidation source directory for Dallas–Fort Worth.">
-  <title>Leaderboard Liquidation | DFW Sources</title>
+  <meta name="description" content="An evidence-led directory of verified Dallas–Fort Worth liquidation sources.">
+  <title>DFW Liquidation Sources | Leaderboard</title>
   <style>
-    :root { --ink:#12201b; --muted:#587066; --paper:#f6f7f2; --card:#fff; --line:#dce4dc; --accent:#176b4d; --accent-soft:#dcefe4; }
-    * { box-sizing:border-box } body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif }
-    header, main { max-width:1120px; margin:auto; padding:28px 24px } header { padding-top:56px } .eyebrow { color:var(--accent); font-weight:750; letter-spacing:.08em; text-transform:uppercase; font-size:.78rem } h1 { margin:.2rem 0 .5rem; font-size:clamp(2rem,5vw,3.7rem); letter-spacing:-.045em; line-height:1.04 } .intro { max-width:720px; color:var(--muted); font-size:1.08rem }
-    .controls { display:flex; gap:12px; flex-wrap:wrap; margin:28px 0 20px } input,select { font:inherit; border:1px solid var(--line); border-radius:8px; padding:11px 12px; background:#fff } input { min-width:260px; flex:1 } select { min-width:190px } .count { color:var(--muted); margin:0 0 14px }
-    #list { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:16px } article { display:flex; flex-direction:column; min-height:290px; padding:20px; border:1px solid var(--line); border-radius:12px; background:var(--card); box-shadow:0 1px 1px rgba(10,40,25,.03) } h2 { font-size:1.22rem; margin:12px 0 4px } .type,.location { margin:0; color:var(--muted) }.badge { align-self:flex-start; padding:4px 8px; border-radius:99px; background:var(--accent-soft); color:#135438; font-size:.78rem; font-weight:700; text-transform:uppercase; letter-spacing:.04em }.tags { display:flex; gap:6px; flex-wrap:wrap; margin:18px 0 }.tag { background:#eef2ee; border-radius:5px; padding:3px 7px; font-size:.85rem }.links { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-top:auto; padding-top:10px } a { color:#075f41; font-weight:650; text-underline-offset:3px }.date { color:var(--muted); font-size:.82rem; margin:12px 0 0 } footer { max-width:1120px; margin:28px auto 0; padding:20px 24px 45px; color:var(--muted); border-top:1px solid var(--line); font-size:.9rem }.empty { grid-column:1/-1; padding:28px; border:1px dashed var(--line); border-radius:12px; color:var(--muted) }
+    :root {
+      color-scheme: light;
+      --ink: #18251f;
+      --muted: #68766f;
+      --paper: #f5f7f5;
+      --surface: #fff;
+      --line: #e2e8e3;
+      --green: #23734e;
+      --green-dark: #15583a;
+      --green-soft: #e8f4ec;
+      --chip: #f0f2f1;
+      --shadow: 0 12px 34px rgb(25 49 35 / 5%);
+    }
+
+    * { box-sizing: border-box }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif }
+    a { color: var(--green-dark); text-underline-offset: 3px }
+    button, input, select { font: inherit }
+    .shell { width: min(1160px, 100% - 48px); margin-inline: auto }
+    .topbar { border-bottom: 1px solid var(--line); background: var(--surface) }
+    .topbar-inner { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 16px }
+    .brand { color: var(--ink); font-size: 1rem; font-weight: 760; letter-spacing: -.02em; text-decoration: none }
+    .brand-mark { display: inline-grid; width: 30px; height: 30px; margin-right: 9px; place-items: center; border-radius: 8px; background: var(--green); color: #fff; font-size: .8rem; vertical-align: middle }
+    .top-link { color: var(--muted); font-size: .9rem; font-weight: 600; text-decoration: none }
+    main { padding-block: 54px 64px }
+    .eyebrow { margin: 0 0 8px; color: var(--green); font-size: .76rem; font-weight: 750; letter-spacing: .11em; text-transform: uppercase }
+    h1 { margin: 0; font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.055em; line-height: 1.08 }
+    .intro { max-width: 670px; margin: 14px 0 30px; color: var(--muted); font-size: 1.04rem }
+    .directory { overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); box-shadow: var(--shadow) }
+    .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px; border-bottom: 1px solid var(--line) }
+    .filters { display: flex; flex: 1; gap: 10px; min-width: 0 }
+    .search-wrap { position: relative; flex: 1; min-width: 160px }
+    .search-icon { position: absolute; top: 50%; left: 13px; color: #849088; pointer-events: none; transform: translateY(-50%) }
+    input, select { min-height: 42px; border: 1px solid #dce4de; border-radius: 8px; background: #fff; color: var(--ink); outline: none }
+    input { width: 100%; padding: 9px 12px 9px 38px }
+    select { width: min(245px, 40vw); padding: 8px 34px 8px 11px }
+    input:focus, select:focus, button:focus-visible, a:focus-visible { outline: 3px solid rgb(35 115 78 / 22%); outline-offset: 2px; border-color: var(--green) }
+    .count { flex: 0 0 auto; color: var(--muted); font-size: .88rem; font-weight: 650; white-space: nowrap }
+    .count strong { color: var(--ink); font-size: 1rem }
+    .featured { margin: 20px 20px 0; padding: 16px; border: 1px solid #e8dcb9; border-radius: 10px; background: #fffcf4 }
+    .featured-heading { display: flex; align-items: center; gap: 9px; margin: 0 0 12px; font-size: .95rem }
+    .featured-badge { padding: 3px 8px; border-radius: 99px; background: #f5e9c9; color: #745719; font-size: .7rem; font-weight: 750; letter-spacing: .04em; text-transform: uppercase }
+    .featured-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px }
+    .featured-item { padding: 12px; border: 1px solid #eee6d4; border-radius: 8px; background: #fff }
+    .featured-item a { font-weight: 700; text-decoration: none }
+    .featured-item p { margin: 4px 0 0; color: var(--muted); font-size: .84rem }
+    .table-scroll { overflow-x: auto; overscroll-behavior-x: contain }
+    table { width: 100%; min-width: 920px; border-collapse: collapse; text-align: left }
+    thead { background: #fafbfa }
+    th { padding: 12px 15px; color: #758179; font-size: .71rem; font-weight: 750; letter-spacing: .075em; text-transform: uppercase; white-space: nowrap }
+    td { padding: 16px 15px; border-top: 1px solid #edf0ed; vertical-align: middle }
+    tbody tr { transition: background .15s ease }
+    tbody tr:hover { background: #fbfcfb }
+    .business-link { color: var(--ink); font-weight: 720; text-decoration: none }
+    .business-link:hover { color: var(--green-dark); text-decoration: underline }
+    .status-cell { min-width: 138px }
+    .status-badge { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border-radius: 99px; background: var(--green-soft); color: var(--green-dark); font-size: .72rem; font-weight: 740; white-space: nowrap }
+    .status-dot { width: 6px; height: 6px; border-radius: 50%; background: #32895b }
+    .checked-date { display: block; margin-top: 5px; color: #818b85; font-size: .74rem }
+    .subtle { color: #526158; font-size: .88rem }
+    .chips { display: flex; flex-wrap: wrap; gap: 5px; max-width: 245px }
+    .chip { padding: 4px 8px; border-radius: 5px; background: var(--chip); color: #526058; font-size: .76rem; line-height: 1.35 }
+    .actions { display: flex; align-items: center; gap: 11px; white-space: nowrap }
+    .claim-link { font-size: .82rem; font-weight: 680; text-decoration: none }
+    .audit-button { padding: 5px 8px; border: 1px solid #e1e7e2; border-radius: 6px; background: #fff; color: #516057; cursor: pointer; font-size: .78rem; font-weight: 620 }
+    .audit-button:hover { border-color: #b8cbbd; color: var(--green-dark) }
+    .empty { padding: 42px 20px; color: var(--muted); text-align: center }
+    .empty strong { display: block; margin-bottom: 4px; color: var(--ink) }
+    .sponsor { display: flex; justify-content: center; gap: 5px; margin: 18px 0 0; color: var(--muted); font-size: .86rem }
+    .sponsor a { font-weight: 680 }
+    footer { padding: 21px 0 28px; border-top: 1px solid var(--line); color: var(--muted); font-size: .83rem }
+    .footer-inner { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap }
+    dialog { width: min(520px, calc(100% - 32px)); padding: 0; border: 1px solid var(--line); border-radius: 14px; background: #fff; color: var(--ink); box-shadow: 0 24px 80px rgb(13 30 20 / 22%) }
+    dialog::backdrop { background: rgb(20 32 25 / 45%); backdrop-filter: blur(2px) }
+    .dialog-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 20px 22px 15px; border-bottom: 1px solid var(--line) }
+    .dialog-head h2 { margin: 0; font-size: 1.12rem; letter-spacing: -.02em }
+    .dialog-head p { margin: 3px 0 0; color: var(--muted); font-size: .84rem }
+    .close-button { width: 32px; height: 32px; border: 1px solid var(--line); border-radius: 7px; background: #fff; color: var(--muted); cursor: pointer; font-size: 1.1rem; line-height: 1 }
+    .dialog-body { padding: 18px 22px 22px }
+    .note-label { margin: 0 0 6px; color: var(--muted); font-size: .72rem; font-weight: 750; letter-spacing: .07em; text-transform: uppercase }
+    .note-text { margin: 0 0 18px; color: #35433a; white-space: pre-wrap }
+    .evidence-link { display: inline-flex; align-items: center; gap: 6px; font-size: .88rem; font-weight: 670 }
+    @media (max-width: 680px) {
+      .shell { width: min(100% - 32px, 1160px) }
+      .topbar-inner { min-height: 60px }
+      main { padding-block: 38px 44px }
+      .intro { margin-bottom: 22px; font-size: .96rem }
+      .toolbar { align-items: stretch; flex-direction: column; gap: 13px; padding: 15px }
+      .filters { flex-direction: column }
+      .search-wrap { flex: none }
+      select { width: 100%; max-width: none }
+      .count { align-self: flex-start }
+      .featured { margin: 15px 15px 0 }
+      .table-scroll { overflow: visible }
+      table, tbody, tr, td { display: block; width: 100%; min-width: 0 }
+      thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; clip-path: inset(50%) }
+      tbody { display: grid; gap: 11px; padding: 13px }
+      tbody tr { display: grid; grid-template-columns: 1fr 1fr; gap: 13px 12px; padding: 15px; border: 1px solid var(--line); border-radius: 10px; background: #fff }
+      tbody tr:hover { background: #fff }
+      td { padding: 0; border: 0 }
+      td::before { display: block; margin-bottom: 5px; color: #849087; content: attr(data-label); font-size: .66rem; font-weight: 750; letter-spacing: .06em; text-transform: uppercase }
+      td:first-child, td:nth-child(5), td:last-child { grid-column: 1 / -1 }
+      td:first-child { font-size: 1rem }
+      .actions { gap: 14px }
+      .chips { max-width: none }
+      .empty { border: 0 }
+      .footer-inner { display: block }
+      .footer-inner span { display: block; margin-top: 5px }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important }
+    }
   </style>
 </head>
 <body>
-  <header>
-    <div class="eyebrow">Dallas–Fort Worth</div>
-    <h1>Liquidation sources, with evidence.</h1>
-    <p class="intro">A practical directory of DFW liquidation suppliers and auction services. Listings are not endorsements. Every displayed fact links to its official source and shows when it was checked.</p>
-  </header>
-  <main>
-    <section class="controls" aria-label="Directory filters">
-      <input id="query" type="search" placeholder="Search name, location, or inventory" aria-label="Search listings">
-      <select id="type" aria-label="Filter by source type"><option value="">All source types</option></select>
+  <div class="topbar">
+    <nav class="topbar-inner shell" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">DFW</span>Liquidation Leaderboard</a>
+      <a class="top-link" href="claim.html">Suggest an update</a>
+    </nav>
+  </div>
+  <main class="shell">
+    <p class="eyebrow">Dallas–Fort Worth directory</p>
+    <h1>Find verified liquidation sources.</h1>
+    <p class="intro">Compare local suppliers and auction services at a glance. Each public listing is backed by an official source; confirm current inventory and terms directly with the business.</p>
+
+    <section class="directory" aria-label="Verified liquidation sources">
+      <div class="toolbar">
+        <div class="filters" role="search">
+          <label class="search-wrap">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="query" type="search" placeholder="Search name, location, inventory" aria-label="Search name, location, or inventory">
+          </label>
+          <select id="filter" aria-label="Filter by source type or location">
+            <option value="">All types and locations</option>
+          </select>
+        </div>
+        <p class="count" id="count" aria-live="polite"></p>
+      </div>
+
+      <section class="featured" id="featured" aria-labelledby="featured-heading" hidden>
+        <h2 class="featured-heading" id="featured-heading">Featured Liquidators</h2>
+        <div class="featured-list" id="featured-list"></div>
+      </section>
+
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Business</th>
+              <th scope="col">Status</th>
+              <th scope="col">Type</th>
+              <th scope="col">Location</th>
+              <th scope="col">Inventory Focus</th>
+              <th scope="col">Action</th>
+            </tr>
+          </thead>
+          <tbody id="list"></tbody>
+        </table>
+      </div>
     </section>
-    <p class="count" id="count" aria-live="polite"></p>
-    <section id="list" aria-label="Liquidation source listings"></section>
+    <p class="sponsor">Interested in reaching local buyers? <a href="claim.html?type=sponsor">Sponsor this directory</a></p>
   </main>
-  <footer>Evidence policy: official business websites or official business social profiles only. Status <strong>source-checked</strong> means an official source was reviewed; it does not mean the business has confirmed its listing. Availability, terms, and prices must be confirmed directly with each source. <a href="claim.html">Claim or update this listing</a></footer>
+
+  <footer>
+    <div class="footer-inner shell">
+      <strong>Evidence-led, not an endorsement.</strong>
+      <span>Source Checked means public information on an official business source was reviewed. Confirm availability and terms with each provider.</span>
+    </div>
+  </footer>
+
+  <dialog id="audit-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head">
+      <div>
+        <h2 id="dialog-title">Audit note</h2>
+        <p id="dialog-business"></p>
+      </div>
+      <button class="close-button" id="close-dialog" type="button" aria-label="Close audit note">×</button>
+    </div>
+    <div class="dialog-body">
+      <p class="note-label">Audit note</p>
+      <p class="note-text" id="dialog-note"></p>
+      <a class="evidence-link" id="dialog-evidence" target="_blank" rel="noopener noreferrer">View official evidence <span aria-hidden="true">↗</span></a>
+    </div>
+  </dialog>
+
   <script>
-    const $ = s => document.querySelector(s);
-    const safe = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    let sources=[];
-    const field = (obj, label) => `<a href="${obj.evidenceUrl}" target="_blank" rel="noopener noreferrer" aria-label="Evidence for ${label}">${safe(obj.value)}</a>`;
+    const $ = selector => document.querySelector(selector);
+    const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    })[char]);
+    const fieldValue = field => {
+      if (typeof field === 'string' || typeof field === 'number') return String(field).trim();
+      if (field && typeof field === 'object' && !Array.isArray(field)) return fieldValue(field.value);
+      return '';
+    };
+    const inventoryValues = inventory => {
+      const items = Array.isArray(inventory)
+        ? inventory
+        : inventory && typeof inventory === 'object' && Array.isArray(inventory.value)
+          ? inventory.value
+          : inventory == null ? [] : [inventory];
+      return items.map(fieldValue).filter(Boolean);
+    };
+    const safeUrl = value => {
+      if (typeof value !== 'string' || !value.trim()) return '#';
+      try {
+        const url = new URL(value, location.href);
+        return url.protocol === 'https:' || url.protocol === 'http:' ? url.href : '#';
+      } catch {
+        return '#';
+      }
+    };
+    const cityFor = location => fieldValue(location).split(',')[0].trim();
+    let sources = [];
+    let displayError = false;
+
     function render() {
-      const term=$('#query').value.toLowerCase(), type=$('#type').value;
-      const filtered=sources.filter(s => !type || s.sourceType.value===type).filter(s => JSON.stringify(s).toLowerCase().includes(term));
-      $('#count').textContent=`${filtered.length} public listing${filtered.length===1?'':'s'}`;
-      $('#list').innerHTML=filtered.length ? filtered.map(s => `<article><span class="badge">${s.status}</span><h2>${field(s.businessName, `${s.businessName.value} name`)}</h2><p class="type">${field(s.sourceType, 'source type')}</p><p class="location">${field(s.location, 'location')}</p><div class="tags">${s.inventoryFocus.map(x=>`<span class="tag">${field(x, 'inventory focus')}</span>`).join('')}</div><div class="links"><a href="${s.website.value}" target="_blank" rel="noopener noreferrer">Visit website</a><a href="${s.evidence[0].url}" target="_blank" rel="noopener noreferrer">View evidence</a><a href="claim.html?business=${encodeURIComponent(s.businessName.value)}&website=${encodeURIComponent(s.website.value)}">Claim or update this listing</a></div><p class="date">Facts checked: ${s.checkedAt}</p></article>`).join('') : '<p class="empty">No matching sources. Try a different search.</p>';
+      const term = $('#query').value.trim().toLocaleLowerCase();
+      const selected = $('#filter').value;
+      const filtered = sources.filter(source => {
+        const searchText = [
+          fieldValue(source.businessName),
+          fieldValue(source.location),
+          ...inventoryValues(source.inventoryFocus)
+        ].join(' ').toLocaleLowerCase();
+        const matchesType = !selected || fieldValue(source.sourceType) === selected || cityFor(source.location) === selected;
+        return matchesType && searchText.includes(term);
+      });
+      const featured = filtered.filter(source => source.featured === true);
+      const organic = filtered.filter(source => source.featured !== true);
+
+      $('#count').innerHTML = `<strong>${filtered.length}</strong> Verified Source${filtered.length === 1 ? '' : 's'}`;
+      $('#featured').hidden = featured.length === 0;
+      $('#featured-list').innerHTML = featured.map(source => `
+        <article class="featured-item">
+          <a href="${safeUrl(fieldValue(source.website))}" target="_blank" rel="noopener noreferrer">${escapeHtml(fieldValue(source.businessName))}</a>
+          <p><span class="featured-badge">Featured</span> ${escapeHtml(fieldValue(source.location))}</p>
+        </article>`).join('');
+
+      $('#list').innerHTML = organic.length ? organic.map(source => {
+        const verified = source.status === 'owner-verified';
+        const statusText = verified ? 'Owner Verified' : 'Source Checked';
+        const chips = inventoryValues(source.inventoryFocus).slice(0, 2);
+        const claimUrl = `claim.html?id=${encodeURIComponent(fieldValue(source.id))}`;
+        const checkedAt = fieldValue(source.checkedAt);
+        return `<tr>
+          <td data-label="Business"><a class="business-link" href="${safeUrl(fieldValue(source.website))}" target="_blank" rel="noopener noreferrer">${escapeHtml(fieldValue(source.businessName) || 'Unnamed source')}</a></td>
+          <td class="status-cell" data-label="Status"><span class="status-badge"><span class="status-dot" aria-hidden="true"></span>${statusText}</span>${checkedAt ? `<time class="checked-date" datetime="${escapeHtml(checkedAt)}">${escapeHtml(checkedAt)}</time>` : ''}</td>
+          <td class="subtle" data-label="Type">${escapeHtml(fieldValue(source.sourceType) || 'Not specified')}</td>
+          <td class="subtle" data-label="Location">${escapeHtml(fieldValue(source.location) || 'Not specified')}</td>
+          <td data-label="Inventory Focus"><div class="chips">${chips.map(item => `<span class="chip">${escapeHtml(item)}</span>`).join('')}</div></td>
+          <td data-label="Action"><div class="actions"><a class="claim-link" href="${claimUrl}">Claim / Update</a><button class="audit-button" type="button" data-audit-id="${escapeHtml(fieldValue(source.id))}">Audit note</button></div></td>
+        </tr>`;
+      }).join('') : `<tr><td colspan="6" class="empty"><strong>No matching sources</strong>Try a different search or filter.</td></tr>`;
     }
-    fetch('data/sources.json').then(r => { if (!r.ok) throw Error('Data could not be loaded'); return r.json() }).then(data => { sources=data.filter(s => s.status==='source-checked' || s.status==='owner-verified'); [...new Set(sources.map(s=>s.sourceType.value))].sort().forEach(t => $('#type').insertAdjacentHTML('beforeend', `<option>${safe(t)}</option>`)); render(); }).catch(() => $('#list').innerHTML='<p class="empty">Directory data is unavailable. Please try again later.</p>');
-    $('#query').addEventListener('input',render); $('#type').addEventListener('change',render);
+
+    function openAuditNote(source) {
+      $('#dialog-business').textContent = fieldValue(source.businessName);
+      $('#dialog-note').textContent = fieldValue(source.auditNote) || 'No audit note is available.';
+      const evidence = $('#dialog-evidence');
+      const auditEvidence = source.auditNote && typeof source.auditNote === 'object' ? source.auditNote.evidenceUrl : '';
+      const firstEvidence = Array.isArray(source.evidence) ? source.evidence[0]?.url : '';
+      const evidenceUrl = safeUrl(auditEvidence || firstEvidence || '');
+      evidence.href = evidenceUrl;
+      evidence.hidden = evidenceUrl === '#';
+      $('#audit-dialog').showModal();
+    }
+
+    $('#list').addEventListener('click', event => {
+      const button = event.target.closest('[data-audit-id]');
+      if (!button) return;
+      const source = sources.find(item => fieldValue(item.id) === button.dataset.auditId);
+      if (source) openAuditNote(source);
+    });
+    $('#close-dialog').addEventListener('click', () => $('#audit-dialog').close());
+    $('#audit-dialog').addEventListener('click', event => {
+      if (event.target === $('#audit-dialog')) $('#audit-dialog').close();
+    });
+    function showError(error) {
+      displayError = true;
+      const message = error instanceof Error ? `${error.name}: ${error.message}` : String(error);
+      $('#count').textContent = 'Directory error';
+      $('#featured').hidden = true;
+      $('#featured-list').replaceChildren();
+      $('#list').innerHTML = '<tr><td colspan="6" class="empty"><strong>Could not display directory data</strong><code id="directory-error"></code></td></tr>';
+      $('#directory-error').textContent = message;
+    }
+
+    function renderSafely() {
+      if (displayError) return;
+      try {
+        render();
+      } catch (error) {
+        showError(error);
+      }
+    }
+
+    $('#query').addEventListener('input', renderSafely);
+    $('#filter').addEventListener('change', renderSafely);
+
+    async function loadSources() {
+      const response = await fetch('data/sources.json');
+      if (!response.ok) throw new Error(`HTTP ${response.status} ${response.statusText} while loading data/sources.json`);
+
+      let data;
+      try {
+        data = await response.json();
+      } catch (error) {
+        const detail = error instanceof Error ? `${error.name}: ${error.message}` : String(error);
+        throw new Error(`Invalid JSON in data/sources.json (${detail})`);
+      }
+      if (!Array.isArray(data)) throw new TypeError('Expected data/sources.json to contain an array of records.');
+
+      sources = data.filter(source => source && typeof source === 'object' &&
+        (source.status === 'source-checked' || source.status === 'owner-verified'));
+      const types = [...new Set(sources.map(source => fieldValue(source.sourceType)).filter(Boolean))].sort();
+      const cities = [...new Set(sources.map(source => cityFor(source.location)).filter(Boolean))].sort();
+      const filter = $('#filter');
+      if (types.length) {
+        const group = document.createElement('optgroup');
+        group.label = 'Source type';
+        types.forEach(value => group.appendChild(new Option(value, value)));
+        filter.add(group);
+      }
+      if (cities.length) {
+        const group = document.createElement('optgroup');
+        group.label = 'Location';
+        cities.forEach(value => group.appendChild(new Option(value, value)));
+        filter.add(group);
+      }
+      renderSafely();
+    }
+
+    loadSources().catch(showError);
   </script>
 </body>
 </html>
