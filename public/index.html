@@ -105,6 +105,8 @@
     tbody tr:hover { background: #fbfcfb }
     .business-link { color: var(--ink); font-weight: 720; text-decoration: none }
     .business-link:hover { color: var(--green-dark); text-decoration: underline }
+    .visit-link { display: block; width: max-content; margin-top: 4px; font-size: .78rem; font-weight: 680; text-decoration: none }
+    .visit-link:hover { text-decoration: underline }
     .status-cell { min-width: 138px }
     .status-badge { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border-radius: 99px; background: var(--green-soft); color: var(--green-dark); font-size: .72rem; font-weight: 740; white-space: nowrap }
     .status-dot { width: 6px; height: 6px; border-radius: 50%; background: #32895b }
@@ -293,20 +295,25 @@
 
       $('#count').innerHTML = `<strong>${filtered.length}</strong> Verified Source${filtered.length === 1 ? '' : 's'}`;
       $('#featured').hidden = featured.length === 0;
-      $('#featured-list').innerHTML = featured.map(source => `
-        <article class="featured-item">
-          <a href="${safeUrl(fieldValue(source.website))}" target="_blank" rel="noopener noreferrer">${escapeHtml(fieldValue(source.businessName))}</a>
-          <p><span class="featured-badge">Featured</span> ${escapeHtml(fieldValue(source.location))}</p>
-        </article>`).join('');
+      $('#featured-list').innerHTML = featured.map(source => {
+        const websiteUrl = safeUrl(fieldValue(source.website));
+        return `
+          <article class="featured-item">
+            <a href="${websiteUrl}" target="_blank" rel="noopener noreferrer">${escapeHtml(fieldValue(source.businessName))}</a>
+            <p><span class="featured-badge">Featured</span> ${escapeHtml(fieldValue(source.location))}</p>
+            ${websiteUrl !== '#' ? `<a class="visit-link" href="${websiteUrl}" target="_blank" rel="noopener noreferrer">Visit site ↗</a>` : ''}
+          </article>`;
+      }).join('');
 
       $('#list').innerHTML = organic.length ? organic.map(source => {
         const verified = source.status === 'owner-verified';
         const statusText = verified ? 'Owner Verified' : 'Source Checked';
         const chips = inventoryValues(source.inventoryFocus).slice(0, 2);
         const claimUrl = `claim.html?id=${encodeURIComponent(fieldValue(source.id))}`;
+        const websiteUrl = safeUrl(fieldValue(source.website));
         const checkedAt = fieldValue(source.checkedAt);
         return `<tr>
-          <td data-label="Business"><a class="business-link" href="${safeUrl(fieldValue(source.website))}" target="_blank" rel="noopener noreferrer">${escapeHtml(fieldValue(source.businessName) || 'Unnamed source')}</a></td>
+          <td data-label="Business"><a class="business-link" href="${websiteUrl}" target="_blank" rel="noopener noreferrer">${escapeHtml(fieldValue(source.businessName) || 'Unnamed source')}</a>${websiteUrl !== '#' ? `<a class="visit-link" href="${websiteUrl}" target="_blank" rel="noopener noreferrer">Visit site ↗</a>` : ''}</td>
           <td class="status-cell" data-label="Status"><span class="status-badge"><span class="status-dot" aria-hidden="true"></span>${statusText}</span>${checkedAt ? `<time class="checked-date" datetime="${escapeHtml(checkedAt)}">${escapeHtml(checkedAt)}</time>` : ''}</td>
           <td class="subtle" data-label="Type">${escapeHtml(fieldValue(source.sourceType) || 'Not specified')}</td>
           <td class="subtle" data-label="Location">${escapeHtml(fieldValue(source.location) || 'Not specified')}</td>

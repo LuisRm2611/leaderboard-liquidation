@@ -55,18 +55,23 @@ function render() {
 
   $('#count').innerHTML = `<strong>${filtered.length}</strong> Verified Source${filtered.length === 1 ? '' : 's'}`;
   $('#featured').hidden = featured.length === 0;
-  $('#featured-list').innerHTML = featured.map(source => `
-    <article class="featured-item">
-      <a href="${safeUrl(fieldValue(source.website))}" target="_blank" rel="noopener noreferrer">${escapeHtml(fieldValue(source.businessName))}</a>
-      <p><span class="featured-badge">Featured</span> ${escapeHtml(fieldValue(source.location))}</p>
-    </article>`).join('');
+  $('#featured-list').innerHTML = featured.map(source => {
+    const websiteUrl = safeUrl(fieldValue(source.website));
+    return `
+      <article class="featured-item">
+        <a href="${websiteUrl}" target="_blank" rel="noopener noreferrer">${escapeHtml(fieldValue(source.businessName))}</a>
+        <p><span class="featured-badge">Featured</span> ${escapeHtml(fieldValue(source.location))}</p>
+        ${websiteUrl !== '#' ? `<a class="visit-link" href="${websiteUrl}" target="_blank" rel="noopener noreferrer">Visit site ↗</a>` : ''}
+      </article>`;
+  }).join('');
 
   $('#list').innerHTML = organic.length ? organic.map(source => {
     const chips = inventoryValues(source.inventoryFocus).slice(0, 2);
     const claimUrl = `claim.html?id=${encodeURIComponent(fieldValue(source.id))}`;
+    const websiteUrl = safeUrl(fieldValue(source.website));
     const checkedAt = fieldValue(source.checkedAt);
     return `<tr>
-      <td data-label="Business"><a class="business-link" href="${safeUrl(fieldValue(source.website))}" target="_blank" rel="noopener noreferrer">${escapeHtml(fieldValue(source.businessName) || 'Unnamed source')}</a></td>
+      <td data-label="Business"><a class="business-link" href="${websiteUrl}" target="_blank" rel="noopener noreferrer">${escapeHtml(fieldValue(source.businessName) || 'Unnamed source')}</a>${websiteUrl !== '#' ? `<a class="visit-link" href="${websiteUrl}" target="_blank" rel="noopener noreferrer">Visit site ↗</a>` : ''}</td>
       <td class="status-cell" data-label="Status"><span class="status-badge"><span class="status-dot" aria-hidden="true"></span>Source Checked</span>${checkedAt ? `<time class="checked-date" datetime="${escapeHtml(checkedAt)}">${escapeHtml(checkedAt)}</time>` : ''}</td>
       <td class="subtle" data-label="Type">${escapeHtml(fieldValue(source.sourceType) || 'Not specified')}</td>
       <td class="subtle" data-label="Location">${escapeHtml(fieldValue(source.location) || 'Not specified')}</td>
