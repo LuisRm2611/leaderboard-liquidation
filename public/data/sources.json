@@ -805,5 +805,496 @@
         "checkedAt": "2026-12-26"
       }
     ]
+  },
+  {
+    "id": "aw-outlet",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "The official site describes AW Outlet as a liquidation outlet, lists its two Fort Worth store addresses, and identifies retailer excess, seasonal goods, returns, closeouts, overstock, and retail product categories.",
+      "evidenceUrl": "https://www.awoutlets.us/",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "AW Outlet",
+      "evidenceUrl": "https://www.awoutlets.us/",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://www.awoutlets.us/",
+      "evidenceUrl": "https://www.awoutlets.us/",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "6260 Hulen Bend Blvd, Fort Worth, TX 76132; 6680 West Fwy, Fort Worth, TX 76116",
+      "evidenceUrl": "https://www.awoutlets.us/",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Retail liquidation outlet",
+      "evidenceUrl": "https://www.awoutlets.us/",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "Retail excess, seasonal inventory, returns, closeouts, and overstock",
+        "evidenceUrl": "https://www.awoutlets.us/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "value": "Apparel, furniture, electronics, home, and garden goods",
+        "evidenceUrl": "https://www.awoutlets.us/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://www.awoutlets.us/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "ilikenew-warehouse",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "The official site lists the Fort Worth warehouse address, current warehouse auctions with local pickup, and discount appliances, home goods, and electronics.",
+      "evidenceUrl": "https://ilikenew.com/auctions",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "iLikeNew Warehouse",
+      "evidenceUrl": "https://ilikenew.com/visit",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://ilikenew.com/",
+      "evidenceUrl": "https://ilikenew.com/visit",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "801 NE 38th St, Fort Worth, TX 76106",
+      "evidenceUrl": "https://ilikenew.com/visit",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Warehouse and online auction seller",
+      "evidenceUrl": "https://ilikenew.com/auctions",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "Discount appliances, home goods, and electronics",
+        "evidenceUrl": "https://ilikenew.com/visit",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "value": "Mixed warehouse-auction merchandise",
+        "evidenceUrl": "https://ilikenew.com/auctions",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://ilikenew.com/visit",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://ilikenew.com/auctions",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "jla-treasures",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "The official site lists JLA Treasures' Plano showroom, estate liquidation and auction services, and its handling of furnishings, art, collections, jewelry, automobiles, and specialty assets.",
+      "evidenceUrl": "https://jlatreasures.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "JLA Treasures",
+      "evidenceUrl": "https://jlatreasures.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://jlatreasures.com/",
+      "evidenceUrl": "https://jlatreasures.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "701 E Plano Pkwy, Suite 305, Plano, TX 75074",
+      "evidenceUrl": "https://jlatreasures.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Estate liquidation and personal-property auction service",
+      "evidenceUrl": "https://jlatreasures.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "Household furnishings, fine art, collections, and jewelry",
+        "evidenceUrl": "https://jlatreasures.com/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "value": "Automobiles and specialty assets",
+        "evidenceUrl": "https://jlatreasures.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://jlatreasures.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "main-auction-services",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "The official website lists current weekly restaurant-equipment auctions, full kitchen liquidations, and pickup locations in Arlington and Irving.",
+      "evidenceUrl": "https://mainauctionservices.com/contact-us/",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "Main Auction Services",
+      "evidenceUrl": "https://mainauctionservices.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://mainauctionservices.com/",
+      "evidenceUrl": "https://mainauctionservices.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "3114 S Cooper St, Arlington, TX 76015; 2100 E Union Bower Rd, Irving, TX 75061",
+      "evidenceUrl": "https://mainauctionservices.com/contact-us/",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Restaurant equipment auction and liquidation service",
+      "evidenceUrl": "https://mainauctionservices.com/current-auctions/",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "Used commercial kitchen equipment",
+        "evidenceUrl": "https://mainauctionservices.com/current-auctions/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "value": "Restaurant and full-kitchen liquidation assets",
+        "evidenceUrl": "https://mainauctionservices.com/current-auctions/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://mainauctionservices.com/contact-us/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://mainauctionservices.com/current-auctions/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "surplus-liquidation-solutions",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "The official website identifies the firm as headquartered in Carrollton and describes its enterprise surplus-asset, IT recovery, capital-equipment liquidation, excess-inventory, and auction services.",
+      "evidenceUrl": "https://surplusliquidationsolutions.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "Surplus Liquidation Solutions, LLC",
+      "evidenceUrl": "https://surplusliquidationsolutions.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://surplusliquidationsolutions.com/",
+      "evidenceUrl": "https://surplusliquidationsolutions.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "Carrollton, TX (headquarters; no street address published)",
+      "evidenceUrl": "https://surplusliquidationsolutions.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Enterprise surplus asset and IT equipment liquidator",
+      "evidenceUrl": "https://surplusliquidationsolutions.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "IT equipment, servers, networking, and data-center assets",
+        "evidenceUrl": "https://surplusliquidationsolutions.com/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "value": "Industrial equipment and excess corporate inventory",
+        "evidenceUrl": "https://surplusliquidationsolutions.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://surplusliquidationsolutions.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "top-auctioneers",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "The official site identifies Top Auctioneers as based in Fort Worth, serving the DFW area, and offering equipment auctions and business-liquidation sales.",
+      "evidenceUrl": "https://topauctioneers.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "Top Auctioneers",
+      "evidenceUrl": "https://topauctioneers.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://topauctioneers.com/",
+      "evidenceUrl": "https://topauctioneers.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "Fort Worth, TX (base; no street address published)",
+      "evidenceUrl": "https://topauctioneers.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Auctioneer and business liquidation service",
+      "evidenceUrl": "https://topauctioneers.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "Heavy equipment and industrial tools",
+        "evidenceUrl": "https://topauctioneers.com/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "value": "Business liquidation, vehicles, and farm assets",
+        "evidenceUrl": "https://topauctioneers.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://topauctioneers.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "when-pigs-fly-estate-sales",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "The official site confirms DFW Metroplex estate liquidation, consignment, and online auctions, lists assets handled, and advertises a January 2027 estate sale.",
+      "evidenceUrl": "https://www.whenpigsflyestatesales.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "When Pigs Fly Estate Sales & Auctions",
+      "evidenceUrl": "https://www.whenpigsflyestatesales.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://www.whenpigsflyestatesales.com/",
+      "evidenceUrl": "https://www.whenpigsflyestatesales.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "Dallas–Fort Worth Metroplex (service area)",
+      "evidenceUrl": "https://www.whenpigsflyestatesales.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Estate liquidation, consignment, and online auction service",
+      "evidenceUrl": "https://www.whenpigsflyestatesales.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "Vehicles, coins, jewelry, luxury goods, and art",
+        "evidenceUrl": "https://www.whenpigsflyestatesales.com/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "value": "Furniture, collectibles, firearms, and historical collections",
+        "evidenceUrl": "https://www.whenpigsflyestatesales.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://www.whenpigsflyestatesales.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "showtime-auctioneers",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "The official site describes its Fort Worth base, active equipment auctions, and auction categories including transportation, heavy equipment, farm and ranch, and oilfield assets.",
+      "evidenceUrl": "https://www.showtimeauctioneers.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "Showtime Auctioneers",
+      "evidenceUrl": "https://www.showtimeauctioneers.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://www.showtimeauctioneers.com/",
+      "evidenceUrl": "https://www.showtimeauctioneers.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "Fort Worth, TX (base; no street address published)",
+      "evidenceUrl": "https://www.showtimeauctioneers.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Heavy equipment and industrial auctioneer",
+      "evidenceUrl": "https://www.showtimeauctioneers.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "Heavy equipment and transportation assets",
+        "evidenceUrl": "https://www.showtimeauctioneers.com/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "value": "Farm, ranch, and oilfield equipment",
+        "evidenceUrl": "https://www.showtimeauctioneers.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://www.showtimeauctioneers.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "kyle-foster-auctioneers",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "The official site lists Kyle Foster Auctioneers Inc. at its Forney address and advertises a forthcoming antique and estate auction with a live online catalog.",
+      "evidenceUrl": "https://www.kylefosterauctioneers.com/contact_us.htm",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "Kyle Foster Auctioneers Inc.",
+      "evidenceUrl": "https://www.kylefosterauctioneers.com/contact_us.htm",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://www.kylefosterauctioneers.com/",
+      "evidenceUrl": "https://www.kylefosterauctioneers.com/contact_us.htm",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "11445 Windy Lane, Forney, TX 75126",
+      "evidenceUrl": "https://www.kylefosterauctioneers.com/contact_us.htm",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Antique and estate auctioneer",
+      "evidenceUrl": "https://www.kylefosterauctioneers.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "Antiques and estate contents",
+        "evidenceUrl": "https://www.kylefosterauctioneers.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://www.kylefosterauctioneers.com/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.kylefosterauctioneers.com/contact_us.htm",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "treasure-trove-estate-sales",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "The official site identifies Treasure Trove as an estate-sale and liquidation provider serving McKinney and Collin County, and lists antiques, collectibles, mid-century, and vintage items.",
+      "evidenceUrl": "https://treasuretroveess.com/mckinney-estate-sales",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "Treasure Trove",
+      "evidenceUrl": "https://treasuretroveess.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://treasuretroveess.com/",
+      "evidenceUrl": "https://treasuretroveess.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "McKinney and Collin County, TX (service area; no street address published)",
+      "evidenceUrl": "https://treasuretroveess.com/mckinney-estate-sales",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Estate sale and liquidation service",
+      "evidenceUrl": "https://treasuretroveess.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "Antiques, collectibles, and mid-century items",
+        "evidenceUrl": "https://treasuretroveess.com/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "value": "Vintage items and general estate contents",
+        "evidenceUrl": "https://treasuretroveess.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://treasuretroveess.com/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://treasuretroveess.com/mckinney-estate-sales",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   }
 ]
