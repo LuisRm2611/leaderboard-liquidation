@@ -28,48 +28,48 @@
   {
     "id": "dealfw",
     "status": "source-checked",
-    "checkedAt": "2026-12-14",
+    "checkedAt": "2026-12-26",
     "auditNote": {
-      "value": "Confirmed name, Arlington address, local liquidation auction, overstock, returns, and pallet auctions. No fields removed.",
+      "value": "Rechecked the official website and confirmed the current address is 2125 Exchange Dr, Arlington, TX 76011.",
       "evidenceUrl": "https://www.dealfw.com/",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-26"
     },
     "businessName": {
       "value": "DealFW Stockyard Co.",
       "evidenceUrl": "https://www.dealfw.com/",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-26"
     },
     "website": {
       "value": "https://www.dealfw.com/",
       "evidenceUrl": "https://www.dealfw.com/",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-26"
     },
     "location": {
-      "value": "1208 Commercial Blvd N, Arlington, TX 76001",
+      "value": "2125 Exchange Dr, Arlington, TX 76011",
       "evidenceUrl": "https://www.dealfw.com/",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-26"
     },
     "sourceType": {
       "value": "Local liquidation auction",
       "evidenceUrl": "https://www.dealfw.com/",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-26"
     },
     "inventoryFocus": [
       {
         "value": "Overstock and returned merchandise",
         "evidenceUrl": "https://www.dealfw.com/",
-        "checkedAt": "2026-12-14"
+        "checkedAt": "2026-12-26"
       },
       {
         "value": "Pallet auctions",
         "evidenceUrl": "https://www.dealfw.com/",
-        "checkedAt": "2026-12-14"
+        "checkedAt": "2026-12-26"
       }
     ],
     "evidence": [
       {
         "url": "https://www.dealfw.com/",
-        "checkedAt": "2026-12-14"
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -411,6 +411,398 @@
       {
         "url": "https://www.liquidationdallastx.com/",
         "checkedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "remex-liquidation",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "Verified the Dallas address and liquidation boxes, pallets, and truckloads on the official website.",
+      "evidenceUrl": "https://remexliquidation.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "REMEX Liquidation",
+      "evidenceUrl": "https://remexliquidation.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://remexliquidation.com/",
+      "evidenceUrl": "https://remexliquidation.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "2406 Walnut Ridge St, Dallas, TX 75229",
+      "evidenceUrl": "https://remexliquidation.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Wholesale liquidation supplier",
+      "evidenceUrl": "https://remexliquidation.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "Liquidation boxes, pallets, and truckloads",
+        "evidenceUrl": "https://remexliquidation.com/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "value": "Customer returns and overstock",
+        "evidenceUrl": "https://remexliquidation.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://remexliquidation.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "great-pyramids-liquidation",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "Verified the Dallas address and wholesale liquidation inventory, including returns, overstock, and pallets, on the official website.",
+      "evidenceUrl": "https://gpliq.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "The Great Pyramids Liquidation",
+      "evidenceUrl": "https://gpliq.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://gpliq.com/",
+      "evidenceUrl": "https://gpliq.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "11292 Leo Ln, Dallas, TX 75229",
+      "evidenceUrl": "https://gpliq.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Wholesale liquidation supplier",
+      "evidenceUrl": "https://gpliq.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "Retailer returns and overstock",
+        "evidenceUrl": "https://gpliq.com/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "value": "Liquidation pallets",
+        "evidenceUrl": "https://gpliq.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://gpliq.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "pallet-empire",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "Verified the Fort Worth warehouse pickup address and listed wholesale liquidation pallets on the official website.",
+      "evidenceUrl": "https://palletempireusa.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "Pallet Empire",
+      "evidenceUrl": "https://palletempireusa.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://palletempireusa.com/",
+      "evidenceUrl": "https://palletempireusa.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "6700 Snowden Rd, Fort Worth, TX 76140",
+      "evidenceUrl": "https://palletempireusa.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Liquidation pallet supplier",
+      "evidenceUrl": "https://palletempireusa.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "Wholesale liquidation pallets",
+        "evidenceUrl": "https://palletempireusa.com/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "value": "Sports goods and mixed merchandise",
+        "evidenceUrl": "https://palletempireusa.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://palletempireusa.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "strickland-auctioneers",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "Verified the Texas-licensed auction service, Burleson base, DFW service area, and business liquidation and estate auction services on the official website.",
+      "evidenceUrl": "https://www.stricklandauctioneers.com/contact-us",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "Strickland Auctioneers",
+      "evidenceUrl": "https://www.stricklandauctioneers.com/contact-us",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://www.stricklandauctioneers.com/",
+      "evidenceUrl": "https://www.stricklandauctioneers.com/contact-us",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "Burleson, TX 76028 (serves Dallas–Fort Worth)",
+      "evidenceUrl": "https://www.stricklandauctioneers.com/contact-us",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Licensed auction and liquidation service",
+      "evidenceUrl": "https://www.stricklandauctioneers.com/contact-us",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "Business and commercial assets",
+        "evidenceUrl": "https://www.stricklandauctioneers.com/business-liquidations-dallas-fort-worth",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "value": "Estate sales and auctions",
+        "evidenceUrl": "https://www.stricklandauctioneers.com/contact-us",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://www.stricklandauctioneers.com/contact-us",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.stricklandauctioneers.com/business-liquidations-dallas-fort-worth",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "dallas-auction-gallery",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "Verified the Dallas showroom address and auction, appraisal, and consignment focus on the official website.",
+      "evidenceUrl": "https://dallasauctiongallery.com/contact/",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "Dallas Auction Gallery",
+      "evidenceUrl": "https://dallasauctiongallery.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://dallasauctiongallery.com/",
+      "evidenceUrl": "https://dallasauctiongallery.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "2223 Monitor Street, Dallas, TX 75207",
+      "evidenceUrl": "https://dallasauctiongallery.com/contact/",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Auction house and estate consignment service",
+      "evidenceUrl": "https://dallasauctiongallery.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "Fine art and antiques",
+        "evidenceUrl": "https://dallasauctiongallery.com/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "value": "Estate jewelry and collectibles",
+        "evidenceUrl": "https://dallasauctiongallery.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://dallasauctiongallery.com/contact/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://dallasauctiongallery.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "dfw-estate-liquidators",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "Verified DFW service coverage, estate sales and online auctions, and handling of antiques, collectibles, and fine furnishings on the official website; it does not publish a street address.",
+      "evidenceUrl": "https://www.dfwestateliquidators.com/services",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "DFW Estate Liquidators",
+      "evidenceUrl": "https://www.dfwestateliquidators.com/services",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://www.dfwestateliquidators.com/",
+      "evidenceUrl": "https://www.dfwestateliquidators.com/services",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "DFW Metroplex (service area)",
+      "evidenceUrl": "https://www.dfwestateliquidators.com/services",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Estate sale and auction service",
+      "evidenceUrl": "https://www.dfwestateliquidators.com/services",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "Antiques and collectibles",
+        "evidenceUrl": "https://www.dfwestateliquidators.com/services",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "value": "Fine furnishings",
+        "evidenceUrl": "https://www.dfwestateliquidators.com/services",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://www.dfwestateliquidators.com/services",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "dallas-estate-buyers",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "Verified whole-estate purchases and private auctions across DFW, plus the listed jewelry, watches, silver, art, and furniture categories on the official website; no street address is published.",
+      "evidenceUrl": "https://dallasestatebuyers.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "Dallas Estate Buyers",
+      "evidenceUrl": "https://dallasestatebuyers.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://dallasestatebuyers.com/",
+      "evidenceUrl": "https://dallasestatebuyers.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "Dallas–Fort Worth, TX (service area)",
+      "evidenceUrl": "https://dallasestatebuyers.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Whole-estate buyer and private auction service",
+      "evidenceUrl": "https://dallasestatebuyers.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "Jewelry, watches, and silver",
+        "evidenceUrl": "https://dallasestatebuyers.com/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "value": "Art and furniture",
+        "evidenceUrl": "https://dallasestatebuyers.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://dallasestatebuyers.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "big-d-discount",
+    "status": "source-checked",
+    "checkedAt": "2026-12-26",
+    "auditNote": {
+      "value": "Verified the Dallas wholesale-district location and wholesale/liquidation pallet offerings and listed product categories on the official website; it does not publish a street address on the page reviewed.",
+      "evidenceUrl": "https://www.bigddiscount.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "businessName": {
+      "value": "Big D Discount",
+      "evidenceUrl": "https://www.bigddiscount.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "website": {
+      "value": "https://www.bigddiscount.com/",
+      "evidenceUrl": "https://www.bigddiscount.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "location": {
+      "value": "Dallas, TX (wholesale district)",
+      "evidenceUrl": "https://www.bigddiscount.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "sourceType": {
+      "value": "Wholesale liquidation pallet and truckload supplier",
+      "evidenceUrl": "https://www.bigddiscount.com/",
+      "checkedAt": "2026-12-26"
+    },
+    "inventoryFocus": [
+      {
+        "value": "Furniture and general merchandise",
+        "evidenceUrl": "https://www.bigddiscount.com/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "value": "Health and beauty, small electronics, and seasonal products",
+        "evidenceUrl": "https://www.bigddiscount.com/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://www.bigddiscount.com/",
+        "checkedAt": "2026-12-26"
       }
     ]
   }
