@@ -127,7 +127,7 @@
       </div>
 
       <div class="form-actions">
-        <p class="hint">Submitting opens an email draft addressed to valeriaramos1990m@gmail.com. Nothing is sent automatically.</p>
+        <p class="hint">Submitting opens an email draft addressed to directory@leaderboard.work. Nothing is sent automatically.</p>
         <button id="submit-button" type="submit">Open email draft</button>
       </div>
     </form>
@@ -142,7 +142,7 @@
     const sponsorMode = params.get('type') === 'sponsor';
     const $ = selector => document.querySelector(selector);
     const fieldValue = field => typeof field === 'string' ? field : field && typeof field.value === 'string' ? field.value : '';
-    const emailAddress = 'valeriaramos1990m@gmail.com';
+    const emailAddress = 'directory@leaderboard.work';
 
     if (params.get('business')) $('#business').value = params.get('business');
     if (params.get('website')) $('#website').value = params.get('website');
