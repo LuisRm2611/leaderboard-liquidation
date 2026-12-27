@@ -80,6 +80,15 @@ tbody tr:hover { background: #fbfcfb }
 .legal-card h2:first-of-type { margin-top: 24px }
 .legal-card p { margin: 0; color: var(--muted) }
 .legal-card .legal-updated { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem }
+.guide-main { max-width: 900px }
+.guide-sections { display: grid; gap: 16px; margin-top: 28px }
+.guide-card { padding: 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: var(--shadow) }
+.guide-card h2 { margin: 0 0 12px; font-size: 1.15rem; letter-spacing: -.02em }
+.guide-card p { margin: 0 0 12px; color: var(--muted) }
+.guide-card p:last-child { margin-bottom: 0 }
+.guide-card ul, .guide-card ol { margin: 0; padding-left: 1.35rem }
+.guide-card li { margin-top: 9px; padding-left: 4px; color: var(--muted) }
+.guide-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 14px }
 footer { padding: 42px 0 0; background: #1c1f1d; color: #fff; font-size: .9rem }
 .footer-inner { width: min(1160px, 100% - 48px); margin-inline: auto }
 .footer-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr); gap: 48px; padding-bottom: 32px }
@@ -125,6 +134,7 @@ dialog::backdrop { background: rgb(20 32 25 / 45%); backdrop-filter: blur(2px) }
   .empty { border: 0 }
   .sponsor { justify-content: center; text-align: center }
   .legal-card { padding: 22px }
+  .guide-card { padding: 20px }
   .footer-inner { width: calc(100% - 32px) }
   .footer-grid { grid-template-columns: 1fr; gap: 28px; padding-bottom: 26px }
 }
