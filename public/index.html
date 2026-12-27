@@ -49,15 +49,17 @@
   <style>
     :root {
       color-scheme: light;
-      --ink: #18251f;
-      --muted: #68766f;
-      --paper: #f5f7f5;
+      --ink: #111613;
+      --muted: #5a655e;
+      --paper: #f6f7f5;
       --surface: #fff;
-      --line: #e2e8e3;
-      --green: #23734e;
-      --green-dark: #15583a;
-      --green-soft: #e8f4ec;
-      --chip: #f0f2f1;
+      --line: #e2e6e3;
+      --green: #1e5631;
+      --green-dark: #164225;
+      --green-soft: #eef1ed;
+      --chip: #eef1ed;
+      --yellow: #f7d44c;
+      --yellow-soft: #fef8df;
       --shadow: 0 12px 34px rgb(25 49 35 / 5%);
     }
 
@@ -75,25 +77,25 @@
     .eyebrow { margin: 0 0 8px; color: var(--green); font-size: .76rem; font-weight: 750; letter-spacing: .11em; text-transform: uppercase }
     h1 { margin: 0; font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.055em; line-height: 1.08 }
     .intro { max-width: 670px; margin: 14px 0 30px; color: var(--muted); font-size: 1.04rem }
-    .city-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: -12px auto 24px; color: var(--muted); font-size: .88rem }
-    .city-nav a { font-weight: 650; text-decoration: none }
-    .city-nav a:hover { text-decoration: underline }
-    .directory { overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); box-shadow: var(--shadow) }
-    .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px; border-bottom: 1px solid var(--line) }
+    .city-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: -12px auto 32px; color: var(--muted); font-size: .88rem }
+    .city-nav a { padding: 7px 13px; border: 1px solid var(--line); border-radius: 9999px; background: var(--surface); font-weight: 650; text-decoration: none }
+    .city-nav a:hover { border-color: var(--green); color: var(--green-dark) }
+    .directory { overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: var(--shadow) }
+    .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 24px; border-bottom: 1px solid var(--line) }
     .filters { display: flex; flex: 1; gap: 10px; min-width: 0 }
     .search-wrap { position: relative; flex: 1; min-width: 160px }
     .search-icon { position: absolute; top: 50%; left: 13px; color: #849088; pointer-events: none; transform: translateY(-50%) }
-    input, select { min-height: 42px; border: 1px solid #dce4de; border-radius: 8px; background: #fff; color: var(--ink); outline: none }
-    input { width: 100%; padding: 9px 12px 9px 38px }
+    input, select { min-height: 46px; border: 1px solid var(--line); border-radius: 12px; background: #fff; color: var(--ink); outline: none }
+    input { width: 100%; padding: 10px 12px 10px 38px }
     select { width: min(245px, 40vw); padding: 8px 34px 8px 11px }
-    input:focus, select:focus, button:focus-visible, a:focus-visible { outline: 3px solid rgb(35 115 78 / 22%); outline-offset: 2px; border-color: var(--green) }
+    input:focus, select:focus, button:focus-visible, a:focus-visible { outline: 3px solid rgb(30 86 49 / 22%); outline-offset: 2px; border-color: var(--green) }
     .count { flex: 0 0 auto; color: var(--muted); font-size: .88rem; font-weight: 650; white-space: nowrap }
     .count strong { color: var(--ink); font-size: 1rem }
-    .featured { margin: 20px 20px 0; padding: 16px; border: 1px solid #e8dcb9; border-radius: 10px; background: #fffcf4 }
+    .featured { margin: 20px 24px 0; padding: 16px; border: 1px solid #f0e5b7; border-radius: 12px; background: var(--yellow-soft) }
     .featured-heading { display: flex; align-items: center; gap: 9px; margin: 0 0 12px; font-size: .95rem }
-    .featured-badge { padding: 3px 8px; border-radius: 99px; background: #f5e9c9; color: #745719; font-size: .7rem; font-weight: 750; letter-spacing: .04em; text-transform: uppercase }
+    .featured-badge { padding: 3px 8px; border-radius: 9999px; background: var(--yellow); color: #3d3518; font-size: .7rem; font-weight: 750; letter-spacing: .04em; text-transform: uppercase }
     .featured-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px }
-    .featured-item { padding: 12px; border: 1px solid #eee6d4; border-radius: 8px; background: #fff }
+    .featured-item { padding: 12px; border: 1px solid #f0e5b7; border-radius: 10px; background: #fff }
     .featured-item a { font-weight: 700; text-decoration: none }
     .featured-item p { margin: 4px 0 0; color: var(--muted); font-size: .84rem }
     .table-scroll { overflow-x: auto; overscroll-behavior-x: contain }
@@ -108,22 +110,31 @@
     .visit-link { display: block; width: max-content; margin-top: 4px; font-size: .78rem; font-weight: 680; text-decoration: none }
     .visit-link:hover { text-decoration: underline }
     .status-cell { min-width: 138px }
-    .status-badge { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border-radius: 99px; background: var(--green-soft); color: var(--green-dark); font-size: .72rem; font-weight: 740; white-space: nowrap }
+    .status-badge { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border-radius: 9999px; background: var(--green-soft); color: var(--green-dark); font-size: .72rem; font-weight: 740; white-space: nowrap }
     .status-dot { width: 6px; height: 6px; border-radius: 50%; background: #32895b }
     .checked-date { display: block; margin-top: 5px; color: #818b85; font-size: .74rem }
     .subtle { color: #526158; font-size: .88rem }
     .chips { display: flex; flex-wrap: wrap; gap: 5px; max-width: 245px }
-    .chip { padding: 4px 8px; border-radius: 5px; background: var(--chip); color: #526058; font-size: .76rem; line-height: 1.35 }
+    .chip { padding: 5px 10px; border-radius: 9999px; background: var(--chip); color: #35433a; font-size: .76rem; line-height: 1.35 }
     .actions { display: flex; align-items: center; gap: 11px; white-space: nowrap }
     .claim-link { font-size: .82rem; font-weight: 680; text-decoration: none }
-    .audit-button { padding: 5px 8px; border: 1px solid #e1e7e2; border-radius: 6px; background: #fff; color: #516057; cursor: pointer; font-size: .78rem; font-weight: 620 }
+    .audit-button { padding: 6px 10px; border: 1px solid var(--line); border-radius: 9999px; background: #fff; color: #516057; cursor: pointer; font-size: .78rem; font-weight: 620 }
     .audit-button:hover { border-color: #b8cbbd; color: var(--green-dark) }
     .empty { padding: 42px 20px; color: var(--muted); text-align: center }
     .empty strong { display: block; margin-bottom: 4px; color: var(--ink) }
-    .sponsor { display: flex; justify-content: center; gap: 5px; margin: 18px 0 0; color: var(--muted); font-size: .86rem }
-    .sponsor a { font-weight: 680 }
-    footer { padding: 21px 0 28px; border-top: 1px solid var(--line); color: var(--muted); font-size: .83rem }
-    .footer-inner { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap }
+    .sponsor { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; margin: 28px 0 0; padding: 18px 24px; border: 1px solid var(--line); border-radius: 16px; background: #1c1f1d; color: #fff; font-size: .92rem }
+    .sponsor a { color: var(--yellow); font-weight: 700; text-decoration: none; transition: color .15s ease }
+    .sponsor a:hover { color: #fff; text-decoration: underline }
+    footer { padding: 42px 0 0; background: #1c1f1d; color: #fff; font-size: .9rem }
+    .footer-inner { width: min(1160px, 100% - 48px); margin-inline: auto }
+    .footer-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr); gap: 48px; padding-bottom: 32px }
+    .footer-brand { margin: 0 0 10px; font-size: 1.08rem; font-weight: 750; letter-spacing: -.02em }
+    .footer-note { max-width: 430px; margin: 0 0 12px; color: rgb(255 255 255 / 76%); line-height: 1.65 }
+    .footer-heading { margin: 0 0 12px; color: rgb(255 255 255 / 65%); font-size: .72rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase }
+    .footer-links { display: grid; justify-items: start; gap: 9px }
+    .footer a { overflow-wrap: anywhere; color: #fff; text-decoration: none; text-underline-offset: 3px }
+    .footer a:hover { color: var(--yellow); text-decoration: underline }
+    .footer-bottom { padding: 17px 0 20px; border-top: 1px solid rgb(255 255 255 / 12%); color: rgb(255 255 255 / 70%); font-size: .8rem; line-height: 1.55 }
     dialog { width: min(520px, calc(100% - 32px)); padding: 0; border: 1px solid var(--line); border-radius: 14px; background: #fff; color: var(--ink); box-shadow: 0 24px 80px rgb(13 30 20 / 22%) }
     dialog::backdrop { background: rgb(20 32 25 / 45%); backdrop-filter: blur(2px) }
     .dialog-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 20px 22px 15px; border-bottom: 1px solid var(--line) }
@@ -144,7 +155,8 @@
       .search-wrap { flex: none }
       select { width: 100%; max-width: none }
       .count { align-self: flex-start }
-      .featured { margin: 15px 15px 0 }
+      .toolbar { padding: 18px }
+      .featured { margin: 15px 18px 0 }
       .table-scroll { overflow: visible }
       table, tbody, tr, td { display: block; width: 100%; min-width: 0 }
       thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; clip-path: inset(50%) }
@@ -158,8 +170,9 @@
       .actions { gap: 14px }
       .chips { max-width: none }
       .empty { border: 0 }
-      .footer-inner { display: block }
-      .footer-inner span { display: block; margin-top: 5px }
+      .sponsor { justify-content: center; text-align: center }
+      .footer-inner { width: calc(100% - 32px) }
+      .footer-grid { grid-template-columns: 1fr; gap: 28px; padding-bottom: 26px }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important }
@@ -222,13 +235,38 @@
         </table>
       </div>
     </section>
-    <p class="sponsor">Interested in reaching local buyers? <a href="claim.html?type=sponsor">Sponsor this directory</a></p>
+    <p class="sponsor"><span>Reach local buyers and resellers</span><a href="claim.html?type=sponsor">Sponsor this directory →</a></p>
   </main>
 
-  <footer>
+  <footer class="footer">
     <div class="footer-inner shell">
-      <strong>Evidence-led, not an endorsement.</strong>
-      <span>Source Checked means public information on an official business source was reviewed. Confirm availability and terms with each provider.</span>
+      <div class="footer-grid">
+        <section>
+          <h2 class="footer-brand">Liquidation Leaderboard</h2>
+          <p class="footer-note">Independent directory of verified liquidation sources in Dallas–Fort Worth. Source-checked listings reflect public business information and do not imply endorsement.</p>
+          <a href="mailto:directory@leaderboard.work">directory@leaderboard.work</a>
+        </section>
+        <nav aria-label="Directories">
+          <h2 class="footer-heading">Directories</h2>
+          <div class="footer-links">
+            <a href="index.html">Full DFW</a>
+            <a href="dallas.html">Dallas</a>
+            <a href="fort-worth.html">Fort Worth</a>
+            <a href="arlington.html">Arlington</a>
+          </div>
+        </nav>
+        <nav aria-label="Actions and policies">
+          <h2 class="footer-heading">Actions &amp; Policies</h2>
+          <div class="footer-links">
+            <a href="claim.html">Claim / Update a listing</a>
+            <a href="claim.html">Suggest an update</a>
+            <a href="claim.html?type=sponsor">Sponsor this directory</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Disclaimer</a>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">© 2026 Liquidation Leaderboard. Verify current inventory, pickup terms, and hours directly with each provider.</div>
     </div>
   </footer>
 
