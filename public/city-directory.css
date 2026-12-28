@@ -64,6 +64,10 @@ tbody tr:hover { background: #fbfcfb }
 .subtle { color: #526158; font-size: .88rem }
 .chips { display: flex; flex-wrap: wrap; gap: 5px; max-width: 245px }
 .chip { padding: 5px 10px; border-radius: 9999px; background: var(--green-soft); color: #35433a; font-size: .76rem; line-height: 1.35 }
+.verification-badges { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px; max-width: 360px }
+.verification-badge { display: inline-flex; align-items: baseline; gap: 3px; padding: 5px 8px; border-radius: 9999px; background: var(--green-soft); color: #526158; font-size: .72rem; line-height: 1.35 }
+.verification-badge strong { color: var(--green); font-weight: 750 }
+.featured-verification { margin-top: 10px }
 .actions { display: flex; align-items: center; gap: 11px; white-space: nowrap }
 .claim-link { font-size: .82rem; font-weight: 680; text-decoration: none }
 .audit-button { padding: 6px 10px; border: 1px solid var(--line); border-radius: 9999px; background: #fff; color: #516057; cursor: pointer; font-size: .78rem; font-weight: 620 }
@@ -127,10 +131,11 @@ dialog::backdrop { background: rgb(20 32 25 / 45%); backdrop-filter: blur(2px) }
   tbody tr:hover { background: #fff }
   td { padding: 0; border: 0 }
   td::before { display: block; margin-bottom: 5px; color: #849087; content: attr(data-label); font-size: .66rem; font-weight: 750; letter-spacing: .06em; text-transform: uppercase }
-  td:first-child, td:nth-child(5), td:last-child { grid-column: 1 / -1 }
+  td:first-child, td:nth-child(5), td:nth-child(6), td:last-child { grid-column: 1 / -1 }
   td:first-child { font-size: 1rem }
   .actions { gap: 14px }
   .chips { max-width: none }
+  .verification-badges { max-width: none }
   .empty { border: 0 }
   .sponsor { justify-content: center; text-align: center }
   .legal-card { padding: 22px }

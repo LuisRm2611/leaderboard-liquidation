@@ -1,6 +1,11 @@
 [
   {
     "id": "quicklotz",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "candidate",
     "checkedAt": "2026-12-14",
     "auditNote": {
@@ -27,6 +32,11 @@
   },
   {
     "id": "dealfw",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -75,6 +85,11 @@
   },
   {
     "id": "deal-factory",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-14",
     "auditNote": {
@@ -123,6 +138,11 @@
   },
   {
     "id": "discount-truckloads",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "candidate",
     "checkedAt": "2026-12-14",
     "auditNote": {
@@ -166,6 +186,11 @@
   },
   {
     "id": "legacy-pallet-liquidators",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-14",
     "auditNote": {
@@ -214,6 +239,11 @@
   },
   {
     "id": "palletcove",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "rejected",
     "checkedAt": "2026-12-14",
     "auditNote": {
@@ -224,6 +254,11 @@
   },
   {
     "id": "lucky-duck-auctions",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-14",
     "auditNote": {
@@ -272,6 +307,11 @@
   },
   {
     "id": "bidstar-auctions",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-14",
     "auditNote": {
@@ -320,6 +360,11 @@
   },
   {
     "id": "united-auction-group",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-14",
     "auditNote": {
@@ -368,6 +413,11 @@
   },
   {
     "id": "richard-hirsch-company",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-14",
     "auditNote": {
@@ -416,6 +466,11 @@
   },
   {
     "id": "remex-liquidation",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -464,6 +519,11 @@
   },
   {
     "id": "great-pyramids-liquidation",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -512,6 +572,11 @@
   },
   {
     "id": "pallet-empire",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -560,6 +625,11 @@
   },
   {
     "id": "strickland-auctioneers",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -612,6 +682,11 @@
   },
   {
     "id": "dallas-auction-gallery",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -664,6 +739,11 @@
   },
   {
     "id": "dfw-estate-liquidators",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -712,6 +792,11 @@
   },
   {
     "id": "dallas-estate-buyers",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -760,6 +845,11 @@
   },
   {
     "id": "big-d-discount",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -808,6 +898,11 @@
   },
   {
     "id": "aw-outlet",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -856,6 +951,11 @@
   },
   {
     "id": "ilikenew-warehouse",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -908,6 +1008,11 @@
   },
   {
     "id": "jla-treasures",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -956,6 +1061,11 @@
   },
   {
     "id": "main-auction-services",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -1008,6 +1118,11 @@
   },
   {
     "id": "surplus-liquidation-solutions",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -1056,6 +1171,11 @@
   },
   {
     "id": "top-auctioneers",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -1104,6 +1224,11 @@
   },
   {
     "id": "when-pigs-fly-estate-sales",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -1152,6 +1277,11 @@
   },
   {
     "id": "showtime-auctioneers",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -1200,6 +1330,11 @@
   },
   {
     "id": "kyle-foster-auctioneers",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -1247,6 +1382,11 @@
   },
   {
     "id": "treasure-trove-estate-sales",
+    "min_format": "Unconfirmed",
+    "manifest_status": "Unconfirmed",
+    "tax_resale_req": "Unconfirmed",
+    "warehouse_proof": "Unconfirmed",
+    "shipping_mode": "Unconfirmed",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {

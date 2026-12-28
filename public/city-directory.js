@@ -16,6 +16,16 @@ const inventoryValues = inventory => {
       : inventory == null ? [] : [inventory];
   return items.map(fieldValue).filter(Boolean);
 };
+const verificationFields = [
+  { key: 'min_format', label: 'Format' },
+  { key: 'manifest_status', label: 'Manifest' },
+  { key: 'tax_resale_req', label: 'Tax / resale' },
+  { key: 'warehouse_proof', label: 'Warehouse' },
+  { key: 'shipping_mode', label: 'Shipping' }
+];
+const renderVerificationBadges = source => verificationFields.map(({ key, label }) =>
+  `<span class="verification-badge"><strong>${label}:</strong> ${escapeHtml(fieldValue(source[key]) || 'Unconfirmed')}</span>`
+).join('');
 const safeUrl = value => {
   if (typeof value !== 'string' || !value.trim()) return '#';
   try {
@@ -61,6 +71,7 @@ function render() {
       <article class="featured-item">
         <a href="${websiteUrl}" target="_blank" rel="noopener noreferrer">${escapeHtml(fieldValue(source.businessName))}</a>
         <p><span class="featured-badge">Featured</span> ${escapeHtml(fieldValue(source.location))}</p>
+        <div class="verification-badges featured-verification" aria-label="Verification details">${renderVerificationBadges(source)}</div>
         ${websiteUrl !== '#' ? `<a class="visit-link" href="${websiteUrl}" target="_blank" rel="noopener noreferrer">Visit site ↗</a>` : ''}
       </article>`;
   }).join('');
@@ -76,9 +87,10 @@ function render() {
       <td class="subtle" data-label="Type">${escapeHtml(fieldValue(source.sourceType) || 'Not specified')}</td>
       <td class="subtle" data-label="Location">${escapeHtml(fieldValue(source.location) || 'Not specified')}</td>
       <td data-label="Inventory Focus"><div class="chips">${chips.map(item => `<span class="chip">${escapeHtml(item)}</span>`).join('')}</div></td>
+      <td data-label="Verification"><div class="verification-badges">${renderVerificationBadges(source)}</div></td>
       <td data-label="Action"><div class="actions"><a class="claim-link" href="${claimUrl}">Claim / Update</a><button class="audit-button" type="button" data-audit-id="${escapeHtml(fieldValue(source.id))}">Audit note</button></div></td>
     </tr>`;
-  }).join('') : `<tr><td colspan="6" class="empty"><strong>No matching sources</strong>Try another search, or check the full DFW directory.</td></tr>`;
+  }).join('') : `<tr><td colspan="7" class="empty"><strong>No matching sources</strong>Try another search, or check the full DFW directory.</td></tr>`;
 }
 
 function openAuditNote(source) {
@@ -99,7 +111,7 @@ function showError(error) {
   $('#count').textContent = 'Directory error';
   $('#featured').hidden = true;
   $('#featured-list').replaceChildren();
-  $('#list').innerHTML = '<tr><td colspan="6" class="empty"><strong>Could not display directory data</strong><code id="directory-error"></code></td></tr>';
+  $('#list').innerHTML = '<tr><td colspan="7" class="empty"><strong>Could not display directory data</strong><code id="directory-error"></code></td></tr>';
   $('#directory-error').textContent = message;
 }
 
