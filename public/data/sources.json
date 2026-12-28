@@ -32,107 +32,109 @@
   },
   {
     "id": "dealfw",
-    "min_format": "Unconfirmed",
+    "min_format": "Single Item / Auction",
     "manifest_status": "Unconfirmed",
     "tax_resale_req": "Unconfirmed",
-    "warehouse_proof": "Unconfirmed",
-    "shipping_mode": "Unconfirmed",
+    "warehouse_proof": "Appointment Only",
+    "shipping_mode": "Pickup + LTL Freight",
+    "verificationCheckedAt": "2026-12-27",
     "status": "source-checked",
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2026-12-27",
     "auditNote": {
       "value": "Rechecked the official website and confirmed the current address is 2125 Exchange Dr, Arlington, TX 76011.",
       "evidenceUrl": "https://www.dealfw.com/",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-27"
     },
     "businessName": {
       "value": "DealFW Stockyard Co.",
       "evidenceUrl": "https://www.dealfw.com/",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-27"
     },
     "website": {
       "value": "https://www.dealfw.com/",
       "evidenceUrl": "https://www.dealfw.com/",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-27"
     },
     "location": {
       "value": "2125 Exchange Dr, Arlington, TX 76011",
       "evidenceUrl": "https://www.dealfw.com/",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-27"
     },
     "sourceType": {
       "value": "Local liquidation auction",
       "evidenceUrl": "https://www.dealfw.com/",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-27"
     },
     "inventoryFocus": [
       {
         "value": "Overstock and returned merchandise",
         "evidenceUrl": "https://www.dealfw.com/",
-        "checkedAt": "2026-12-26"
+        "checkedAt": "2026-12-27"
       },
       {
         "value": "Pallet auctions",
         "evidenceUrl": "https://www.dealfw.com/",
-        "checkedAt": "2026-12-26"
+        "checkedAt": "2026-12-27"
       }
     ],
     "evidence": [
       {
         "url": "https://www.dealfw.com/",
-        "checkedAt": "2026-12-26"
+        "checkedAt": "2026-12-27"
       }
     ]
   },
   {
     "id": "deal-factory",
-    "min_format": "Unconfirmed",
-    "manifest_status": "Unconfirmed",
+    "min_format": "Single Pallet",
+    "manifest_status": "Varies by Lot",
     "tax_resale_req": "Unconfirmed",
-    "warehouse_proof": "Unconfirmed",
-    "shipping_mode": "Unconfirmed",
+    "warehouse_proof": "Verified Dock + Hours",
+    "shipping_mode": "Local Pickup Only",
+    "verificationCheckedAt": "2026-12-27",
     "status": "source-checked",
-    "checkedAt": "2026-12-14",
+    "checkedAt": "2026-12-27",
     "auditNote": {
       "value": "Confirmed name, Dallas warehouse address, liquidation warehouse, customer returns, pallets, and truckloads. No fields removed.",
       "evidenceUrl": "https://www.dealfactoryus.com/",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-27"
     },
     "businessName": {
       "value": "DEAL FACTORY",
       "evidenceUrl": "https://www.dealfactoryus.com/",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-27"
     },
     "website": {
       "value": "https://www.dealfactoryus.com/",
       "evidenceUrl": "https://www.dealfactoryus.com/",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-27"
     },
     "location": {
       "value": "10836 Grissom Ln Suite 109, Dallas, TX 75229",
       "evidenceUrl": "https://www.dealfactoryus.com/",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-27"
     },
     "sourceType": {
       "value": "Liquidation warehouse",
       "evidenceUrl": "https://www.dealfactoryus.com/",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-27"
     },
     "inventoryFocus": [
       {
         "value": "Customer returns",
         "evidenceUrl": "https://www.dealfactoryus.com/",
-        "checkedAt": "2026-12-14"
+        "checkedAt": "2026-12-27"
       },
       {
         "value": "Pallets and truckloads",
         "evidenceUrl": "https://www.dealfactoryus.com/",
-        "checkedAt": "2026-12-14"
+        "checkedAt": "2026-12-27"
       }
     ],
     "evidence": [
       {
         "url": "https://www.dealfactoryus.com/",
-        "checkedAt": "2026-12-14"
+        "checkedAt": "2026-12-27"
       }
     ]
   },
@@ -186,54 +188,55 @@
   },
   {
     "id": "legacy-pallet-liquidators",
-    "min_format": "Unconfirmed",
+    "min_format": "Single Pallet",
     "manifest_status": "Unconfirmed",
     "tax_resale_req": "Unconfirmed",
-    "warehouse_proof": "Unconfirmed",
-    "shipping_mode": "Unconfirmed",
+    "warehouse_proof": "Online Only / Unverified",
+    "shipping_mode": "Pickup + LTL Freight",
+    "verificationCheckedAt": "2026-12-27",
     "status": "source-checked",
-    "checkedAt": "2026-12-14",
+    "checkedAt": "2026-12-27",
     "auditNote": {
       "value": "Confirmed name, Dallas–Fort Worth coverage, wholesale liquidation pallets, and truckload opportunities. No fields removed.",
       "evidenceUrl": "https://legacypalletliquidators.com/index.html",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-27"
     },
     "businessName": {
       "value": "Legacy Pallet Liquidators",
       "evidenceUrl": "https://legacypalletliquidators.com/index.html",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-27"
     },
     "website": {
       "value": "https://legacypalletliquidators.com/",
       "evidenceUrl": "https://legacypalletliquidators.com/index.html",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-27"
     },
     "location": {
       "value": "Dallas–Fort Worth, Texas",
       "evidenceUrl": "https://legacypalletliquidators.com/index.html",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-27"
     },
     "sourceType": {
       "value": "Wholesale pallet liquidator",
       "evidenceUrl": "https://legacypalletliquidators.com/index.html",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-27"
     },
     "inventoryFocus": [
       {
         "value": "Liquidation pallets",
         "evidenceUrl": "https://legacypalletliquidators.com/index.html",
-        "checkedAt": "2026-12-14"
+        "checkedAt": "2026-12-27"
       },
       {
         "value": "Truckload inventory",
         "evidenceUrl": "https://legacypalletliquidators.com/index.html",
-        "checkedAt": "2026-12-14"
+        "checkedAt": "2026-12-27"
       }
     ],
     "evidence": [
       {
         "url": "https://legacypalletliquidators.com/index.html",
-        "checkedAt": "2026-12-14"
+        "checkedAt": "2026-12-27"
       }
     ]
   },
@@ -466,64 +469,66 @@
   },
   {
     "id": "remex-liquidation",
-    "min_format": "Unconfirmed",
-    "manifest_status": "Unconfirmed",
+    "min_format": "Case / Box",
+    "manifest_status": "Varies by Lot",
     "tax_resale_req": "Unconfirmed",
-    "warehouse_proof": "Unconfirmed",
-    "shipping_mode": "Unconfirmed",
+    "warehouse_proof": "Verified Dock + Hours",
+    "shipping_mode": "Export / Container",
+    "verificationCheckedAt": "2026-12-27",
     "status": "source-checked",
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2026-12-27",
     "auditNote": {
       "value": "Verified the Dallas address and liquidation boxes, pallets, and truckloads on the official website.",
       "evidenceUrl": "https://remexliquidation.com/",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-27"
     },
     "businessName": {
       "value": "REMEX Liquidation",
       "evidenceUrl": "https://remexliquidation.com/",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-27"
     },
     "website": {
       "value": "https://remexliquidation.com/",
       "evidenceUrl": "https://remexliquidation.com/",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-27"
     },
     "location": {
       "value": "2406 Walnut Ridge St, Dallas, TX 75229",
       "evidenceUrl": "https://remexliquidation.com/",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-27"
     },
     "sourceType": {
       "value": "Wholesale liquidation supplier",
       "evidenceUrl": "https://remexliquidation.com/",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-27"
     },
     "inventoryFocus": [
       {
         "value": "Liquidation boxes, pallets, and truckloads",
         "evidenceUrl": "https://remexliquidation.com/",
-        "checkedAt": "2026-12-26"
+        "checkedAt": "2026-12-27"
       },
       {
         "value": "Customer returns and overstock",
         "evidenceUrl": "https://remexliquidation.com/",
-        "checkedAt": "2026-12-26"
+        "checkedAt": "2026-12-27"
       }
     ],
     "evidence": [
       {
         "url": "https://remexliquidation.com/",
-        "checkedAt": "2026-12-26"
+        "checkedAt": "2026-12-27"
       }
     ]
   },
   {
     "id": "great-pyramids-liquidation",
-    "min_format": "Unconfirmed",
+    "min_format": "Single Pallet",
     "manifest_status": "Unconfirmed",
     "tax_resale_req": "Unconfirmed",
-    "warehouse_proof": "Unconfirmed",
-    "shipping_mode": "Unconfirmed",
+    "warehouse_proof": "Verified Dock + Hours",
+    "shipping_mode": "Local Pickup Only",
+    "verificationCheckedAt": "2026-12-27",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -572,54 +577,55 @@
   },
   {
     "id": "pallet-empire",
-    "min_format": "Unconfirmed",
+    "min_format": "Single Pallet",
     "manifest_status": "Unconfirmed",
     "tax_resale_req": "Unconfirmed",
-    "warehouse_proof": "Unconfirmed",
-    "shipping_mode": "Unconfirmed",
+    "warehouse_proof": "Appointment Only",
+    "shipping_mode": "Pickup + LTL Freight",
+    "verificationCheckedAt": "2026-12-27",
     "status": "source-checked",
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2026-12-27",
     "auditNote": {
       "value": "Verified the Fort Worth warehouse pickup address and listed wholesale liquidation pallets on the official website.",
       "evidenceUrl": "https://palletempireusa.com/",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-27"
     },
     "businessName": {
       "value": "Pallet Empire",
       "evidenceUrl": "https://palletempireusa.com/",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-27"
     },
     "website": {
       "value": "https://palletempireusa.com/",
       "evidenceUrl": "https://palletempireusa.com/",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-27"
     },
     "location": {
       "value": "6700 Snowden Rd, Fort Worth, TX 76140",
       "evidenceUrl": "https://palletempireusa.com/",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-27"
     },
     "sourceType": {
       "value": "Liquidation pallet supplier",
       "evidenceUrl": "https://palletempireusa.com/",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-27"
     },
     "inventoryFocus": [
       {
         "value": "Wholesale liquidation pallets",
         "evidenceUrl": "https://palletempireusa.com/",
-        "checkedAt": "2026-12-26"
+        "checkedAt": "2026-12-27"
       },
       {
         "value": "Sports goods and mixed merchandise",
         "evidenceUrl": "https://palletempireusa.com/",
-        "checkedAt": "2026-12-26"
+        "checkedAt": "2026-12-27"
       }
     ],
     "evidence": [
       {
         "url": "https://palletempireusa.com/",
-        "checkedAt": "2026-12-26"
+        "checkedAt": "2026-12-27"
       }
     ]
   },
@@ -898,11 +904,12 @@
   },
   {
     "id": "aw-outlet",
-    "min_format": "Unconfirmed",
+    "min_format": "Single Item / Auction",
     "manifest_status": "Unconfirmed",
     "tax_resale_req": "Unconfirmed",
-    "warehouse_proof": "Unconfirmed",
-    "shipping_mode": "Unconfirmed",
+    "warehouse_proof": "Verified Dock + Hours",
+    "shipping_mode": "Local Pickup Only",
+    "verificationCheckedAt": "2026-12-27",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -951,11 +958,12 @@
   },
   {
     "id": "ilikenew-warehouse",
-    "min_format": "Unconfirmed",
+    "min_format": "Single Item / Auction",
     "manifest_status": "Unconfirmed",
     "tax_resale_req": "Unconfirmed",
-    "warehouse_proof": "Unconfirmed",
-    "shipping_mode": "Unconfirmed",
+    "warehouse_proof": "Verified Dock + Hours",
+    "shipping_mode": "Local Pickup Only",
+    "verificationCheckedAt": "2026-12-27",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
@@ -1061,11 +1069,12 @@
   },
   {
     "id": "main-auction-services",
-    "min_format": "Unconfirmed",
+    "min_format": "Single Item / Auction",
     "manifest_status": "Unconfirmed",
     "tax_resale_req": "Unconfirmed",
-    "warehouse_proof": "Unconfirmed",
-    "shipping_mode": "Unconfirmed",
+    "warehouse_proof": "Verified Dock + Hours",
+    "shipping_mode": "Local Pickup Only",
+    "verificationCheckedAt": "2026-12-27",
     "status": "source-checked",
     "checkedAt": "2026-12-26",
     "auditNote": {
